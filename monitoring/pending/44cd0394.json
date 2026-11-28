@@ -1,0 +1,28 @@
+{
+ "sheet": "Demo SS2",
+ "id": "44cd0394",
+ "detected_at": "2026-11-28T20:25:00Z",
+ "fields": {
+  "petugas": "Ir. Agung",
+  "nomor_demo": "02",
+  "id": "44cd0394",
+  "lokasi": "Daya Murni, Kec. Tumi Jajar, Kab. Tulang Bawang Barat, Lampung, Indonesia",
+  "koordinat": "-4.623801, 105.073598",
+  "petani": "Sardi",
+  "hp_petani": "6285369384225",
+  "herbisida_fp": "Neocron",
+  "varietas": "NK7328 (Sumo)",
+  "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+  "pola_tanam": "Jagung - Jagung",
+  "gulma_sulit": "Elesuine indica / lulangan , Rottboellia exaltata / branjangan",
+  "timing": ">30",
+  "fp_7_umum": "2",
+  "fp_7_khusus": "2",
+  "fp_7_performa": "2",
+  "cap_7_umum": "2",
+  "cap_7_khusus": "2",
+  "cap_7_performa": "2",
+  "disukai_7": "Plot Capreno"
+ },
+ "new_keys": ["petugas", "nomor_demo", "id", "lokasi", "koordinat", "petani", "hp_petani", "herbisida_fp", "varietas", "olah_tanah", "pola_tanam", "gulma_sulit", "timing", "fp_7_umum", "fp_7_khusus", "fp_7_performa", "cap_7_umum", "cap_7_khusus", "cap_7_performa", "disukai_7"]
+}

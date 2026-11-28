@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T20:21:54Z",
+ "generated_at": "2026-11-28T20:26:00Z",
  "schema_version": 4,
  "sheets": {
   "Demo SS": {
@@ -87,7 +87,7 @@
      "id": "4e03451c",
      "nomor_demo": "01",
      "petugas": "Lutfi Fauzi",
-     "_hash": "cf40302d7e41657d5af691d882ec7920e3a8ea56845f3becdc9abbd95a751d5c"
+     "_hash": "ba711f61fa179a9308855341dd612ac9bd3eec02c7274725115f0de73e34ee49"
     },
     "398dcf8d": {
      "id": "398dcf8d",
@@ -282,7 +282,7 @@
      "id": "bfce7aa3",
      "nomor_demo": "Lamteng D 01",
      "petugas": "Della",
-     "_hash": "d10060651dea356fa69a2243a0912bec88116b8c8649e738d45ea1962c1405c9"
+     "_hash": "90156c998de6223f5a1be77e671e8d610fc2b87cab908949b2629d1b33e67d0f"
     },
     "bed83bf1": {
      "id": "bed83bf1",
@@ -300,7 +300,7 @@
      "id": "8fefb8e9",
      "nomor_demo": "OKU R 02",
      "petugas": "Rio Junaidi",
-     "_hash": "2199375427675d4913b428252b5d389b1dc36aa798eaebfc1ef0465a7fd8e83d"
+     "_hash": "9ca5a10256e7f6804f167a93cbfbbf50437747e86216eb82d7e1d13298d0a37b"
     },
     "abeda7ab": {
      "id": "abeda7ab",
@@ -319,6 +319,12 @@
      "nomor_demo": "Lamteng D 03",
      "petugas": "Della",
      "_hash": "d4f2a127bbcbbd2563cb87db713a78630c11b2a29deaa0f68fe903af1bf67c66"
+    },
+    "44cd0394": {
+     "id": "44cd0394",
+     "nomor_demo": "02",
+     "petugas": "Ir. Agung",
+     "_hash": "cb64c07dd242dd201d97da8659d4cec9bb9ba768fcc69943c71147f582e9c5b0"
     }
    }
   },

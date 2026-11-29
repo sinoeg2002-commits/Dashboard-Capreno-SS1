@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:26:00Z",
+ "generated_at": "2026-11-29T20:20:59Z",
  "schema_version": 4,
  "sheets": {
   "Demo SS": {
@@ -75,7 +75,7 @@
      "id": "8aad14c0",
      "nomor_demo": "DA 03 Negeri Katon (Sidomulyo)",
      "petugas": "Dwi Aprianto",
-     "_hash": "ac3d806849cef1aa2b43b2eb214ec3d5f873299168f335a4d21436b5a139a9e7"
+     "_hash": "f12549982433f6cc581104bf9cdc498e6693460e927b1c481cfc7673d77c7160"
     },
     "14fd8215": {
      "id": "14fd8215",
@@ -124,6 +124,12 @@
      "nomor_demo": "Hendrik, 02",
      "petugas": "Hendrik Putra Remaja",
      "_hash": "d3bf17c59e2a1ffd79d19307cfe496b376088b3ebc159c4b1c953a70711dc2cb"
+    },
+    "5468fe88": {
+     "id": "5468fe88",
+     "nomor_demo": "02",
+     "petugas": "Afriza Adya",
+     "_hash": "cc5a1a72d7ba4039830b804e23cf22915e780e6e0f98506eb79833a7104b5579"
     }
    }
   },

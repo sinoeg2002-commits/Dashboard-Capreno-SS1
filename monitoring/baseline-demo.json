@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T20:20:59Z",
+ "generated_at": "2026-12-01T20:21:32Z",
  "schema_version": 4,
  "sheets": {
   "Demo SS": {
@@ -117,19 +117,25 @@
      "id": "3f3d97e3",
      "nomor_demo": "HENDRIK - 01",
      "petugas": "Hendrik Putra Remaja",
-     "_hash": "364e6f3420236720528fe96c45b709b133d659ab9beda50c1c2cf83270fd7e92"
+     "_hash": "d66fd9a085d3cfd93be44a3512f0c1e86a483b3a4905987094982016e289e441"
     },
     "a0fb6f58": {
      "id": "a0fb6f58",
      "nomor_demo": "Hendrik, 02",
      "petugas": "Hendrik Putra Remaja",
-     "_hash": "d3bf17c59e2a1ffd79d19307cfe496b376088b3ebc159c4b1c953a70711dc2cb"
+     "_hash": "b9314c1a2d3ac109fc2e1d3f52fbecce118ede49c0135a8f1feacb24f25686ec"
     },
     "5468fe88": {
      "id": "5468fe88",
      "nomor_demo": "02",
      "petugas": "Afriza Adya",
      "_hash": "cc5a1a72d7ba4039830b804e23cf22915e780e6e0f98506eb79833a7104b5579"
+    },
+    "da0a6347": {
+     "id": "da0a6347",
+     "nomor_demo": "",
+     "petugas": "",
+     "_hash": "edf0322000c5f485f6bfcb057bf4c034a914257ea61d78280b672328ba8c2b40"
     }
    }
   },
@@ -294,7 +300,7 @@
      "id": "bed83bf1",
      "nomor_demo": "Lamteng D 02",
      "petugas": "Della",
-     "_hash": "e07ce1c7e8d2eacd1005f089505d930deffe3ec8725b51c3109810a63cf2cb3f"
+     "_hash": "f0b4ad6895efd2ceadb7c5a7db695db94516f99f116708b27140d22b8abd0de2"
     },
     "8a5d99b4": {
      "id": "8a5d99b4",
@@ -621,6 +627,12 @@
      "nomor_demo": "Sumbawa 07",
      "petugas": "Lalu Zaenal Muttaqin",
      "_hash": "c80baa7289cf2a23bbec1664db53567550519906e73557470de6c51ff4400b6e"
+    },
+    "e31ccc41": {
+     "id": "e31ccc41",
+     "nomor_demo": "",
+     "petugas": "Desy_Fitria",
+     "_hash": "5e2e41a1fbef67f4715c99729d1f7b2408d265b189ef207f0ad0932279dc7caf"
     }
    }
   },

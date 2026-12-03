@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS",
   "id": "d747612f",
-  "detected_at": "2026-11-23T20:25:00Z",
+  "detected_at": "2026-12-03T20:21:21Z",
   "fields": {
     "petugas": "Lutfi Fauzi",
     "nomor_demo": "02",
@@ -9,7 +9,6 @@
     "lokasi": "Jaya Asri, Kec. Metro Kibang, Kabupaten Lampung Timur, Lampung, Indonesia",
     "koordinat": "-5.223429, 105.338310",
     "petani": "Dedi Firmansyah",
-    "hp_petani": "#ERROR!",
     "herbisida_fp": "Macerio",
     "varietas": "NK7328 (Sumo)",
     "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
@@ -18,24 +17,25 @@
     "timing": "10-15",
     "tgl_tanam": "2026-11-05T00:00:00",
     "tgl_aplikasi": "2026-11-23T00:00:00",
+    "fp_7_umum": "2",
+    "fp_7_khusus": "2",
+    "fp_7_performa": "3",
+    "cap_7_umum": "4",
+    "cap_7_khusus": "3",
+    "cap_7_performa": "2",
+    "disukai_7": "Plot Capreno",
+    "alasan_7": "Lebok bersih dari gulma",
     "foto_fp_21": "uc?export=view&id=",
     "foto_cap_21": "uc?export=view&id="
   },
   "new_keys": [
-    "petugas",
-    "nomor_demo",
-    "id",
-    "lokasi",
-    "koordinat",
-    "petani",
-    "hp_petani",
-    "herbisida_fp",
-    "varietas",
-    "olah_tanah",
-    "pola_tanam",
-    "gulma_sulit",
-    "timing",
-    "tgl_tanam",
-    "tgl_aplikasi"
+    "fp_7_umum",
+    "fp_7_khusus",
+    "fp_7_performa",
+    "cap_7_umum",
+    "cap_7_khusus",
+    "cap_7_performa",
+    "disukai_7",
+    "alasan_7"
   ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:21:24Z",
+ "generated_at": "2026-12-05T20:19:41Z",
  "schema_version": 4,
  "sheets": {
   "Demo SS": {
@@ -105,7 +105,7 @@
      "id": "fa391278",
      "nomor_demo": "LamSel- SS- AS- 01",
      "petugas": "Anto Suwanto",
-     "_hash": "16c4162665e787454876c286767152823d6d5d7e8baee770d081315b1f11df23"
+     "_hash": "0ff43c265893a4edfb4182f20998973359c5890d3db2c74e39ba83f51af8d3f3"
     },
     "d747612f": {
      "id": "d747612f",
@@ -129,7 +129,7 @@
      "id": "5468fe88",
      "nomor_demo": "02",
      "petugas": "Afriza Adya",
-     "_hash": "cc5a1a72d7ba4039830b804e23cf22915e780e6e0f98506eb79833a7104b5579"
+     "_hash": "239b681e13df53d2bdf8c258243b6d3448f8117ba4e59e4f848fb19324ec4909"
     },
     "da0a6347": {
      "id": "da0a6347",

@@ -65,6 +65,24 @@ FIELD_MAP = {
     "foto_cap_0": "linkFotoCapreno0HSA",
 
     "komentar_petani": "Komentar Petani",
+
+    # FGD fields that live directly on the Demo tab (one per demo row, no
+    # cross-territory duplication) -- distinct from the separate full-
+    # questionnaire "FGD" tab handled by fgd_schema.py. Per-demo instructions:
+    # prefer these over fgd_schema.py's data when both exist for the same
+    # demo, since these aren't subject to the cross-territory duplicate-
+    # account problem that tab has. They're not a strict superset though --
+    # some demos (e.g. Della's Lamteng D02, Rio Junaidi's OKU R01) only have
+    # real content here and nothing in the separate FGD tab, while others
+    # (Ristono/Cahyo/Didik Setiawan) have a full questionnaire response only
+    # in the separate tab plus a shorter independent AI-summary here.
+    "tgl_estimasi_fgd": "Tanggal estimasi FGD (40 HST)",
+    "data_fgd": "DATA FGD",  # "Buka"/"Tutup" status flag, not FGD question content
+    "contoh_pertanyaan_fgd": "Contoh pertanyaan FGD",
+    "tgl_fgd": "Tanggal FGD",
+    "hasil_fgd_demo": "Hasil FGD tulis di sini. Jika perekaman menggunakan AI Chat GPT atau Gemini, copy paste hasil FGD di sini",
+    "foto_fgd_1": "Foto 1 FGD",
+    "foto_fgd_2": "Foto 2 FGD",
 }
 
 HEADER_TO_KEY = {v: k for k, v in FIELD_MAP.items()}

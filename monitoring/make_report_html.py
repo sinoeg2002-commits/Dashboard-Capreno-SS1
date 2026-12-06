@@ -191,6 +191,24 @@ def build(payload):
         cls = " new" if ("komentar_21" in new_keys or "komentar_petani" in new_keys) else ""
         feedback_blocks.append(f'<div class="quote{cls}"><div class="qhead">Komentar</div><div class="qbody">“{esc(komentar)}”</div></div>')
 
+    fgd_blocks = []
+    hasil_fgd = f.get("hasil_fgd_demo")
+    tgl_fgd = f.get("tgl_fgd")
+    fgd_photo_1 = photos.get("foto_fgd_1")
+    fgd_photo_2 = photos.get("foto_fgd_2")
+    if hasil_fgd or tgl_fgd or fgd_photo_1 or fgd_photo_2:
+        cls = " new" if any(k in new_keys for k in ("hasil_fgd_demo", "tgl_fgd", "foto_fgd_1", "foto_fgd_2")) else ""
+        head = "Hasil FGD" + (f' &middot; {esc(fmt_val("tgl_fgd", tgl_fgd))}' if tgl_fgd else "")
+        def fgd_cell(path, label):
+            return f'<div class="pcell"><img src="file://{esc(path)}"><div class="plabel">{label}</div></div>' if path else ""
+        photos_html = f'<div class="prow">{fgd_cell(fgd_photo_1, "Foto 1")}{fgd_cell(fgd_photo_2, "Foto 2")}</div>' if (fgd_photo_1 or fgd_photo_2) else ""
+        fgd_blocks.append(
+            f'<div class="quote{cls}"><div class="qhead">{head}</div>'
+            + (f'<div class="qbody">“{esc(hasil_fgd)}”</div>' if hasil_fgd else "")
+            + photos_html
+            + '</div>'
+        )
+
     html = f'''<!doctype html>
 <html><head><meta charset="utf-8"><style>
   * {{ box-sizing: border-box; }}
@@ -252,6 +270,8 @@ def build(payload):
     {'<div class="sec">Foto dokumentasi</div>' + ''.join(photo_blocks) if photo_blocks else ''}
 
     {'<div class="sec">Feedback petugas / petani</div>' + ''.join(feedback_blocks) if feedback_blocks else ''}
+
+    {'<div class="sec">Diskusi Kelompok (FGD)</div>' + ''.join(fgd_blocks) if fgd_blocks else ''}
   </div>
   <div class="ftr">Terdeteksi: {esc(detected_at)} &middot; Kotak oranye = data yang baru masuk pada pengecekan ini &middot; Dihasilkan otomatis oleh sistem monitoring Dashboard Capreno SS1.</div>
 </div></body></html>'''

@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS",
   "id": "3f3d97e3",
-  "detected_at": "2026-12-02T20:22:18Z",
+  "detected_at": "2026-12-06T20:17:21Z",
   "fields": {
     "petugas": "Hendrik Putra Remaja",
     "nomor_demo": "HENDRIK - 01",
@@ -26,13 +26,15 @@
     "disukai_7": "Plot Capreno",
     "alasan_7": "Gulmanya bersih",
     "foto_fp_21": "uc?export=view&id=",
-    "foto_cap_21": "uc?export=view&id="
+    "foto_cap_21": "uc?export=view&id=",
+    "tgl_estimasi_fgd": "2027-01-03T00:00:00"
   },
   "new_keys": [
     "fp_7_khusus",
     "fp_7_performa",
     "cap_7_umum",
     "cap_7_khusus",
-    "cap_7_performa"
+    "cap_7_performa",
+    "tgl_estimasi_fgd"
   ]
 }

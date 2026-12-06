@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS2",
   "id": "8b3b0d93",
-  "detected_at": "2026-12-03T20:21:21Z",
+  "detected_at": "2026-12-06T20:17:21Z",
   "fields": {
     "petugas": "Della",
     "nomor_demo": "05",
@@ -9,16 +9,18 @@
     "lokasi": "Muji Rahayu, Seputih Agung, Central Lampung Regency, Lampung, Indonesia",
     "koordinat": "-4.921260, 105.104287",
     "petani": "Saryanto",
+    "hp_petani": "081366828642",
     "herbisida_fp": "Macerio",
     "varietas": "P27",
     "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
     "pola_tanam": "Jagung - Jagung",
     "gulma_sulit": "Cyperus rotundus / tekian , Cynodon dactylon / grinting",
     "timing": "10-15",
-    "tgl_tanam": "2026-11-18T00:00:00",
+    "tgl_tanam": "2026-11-20T00:00:00",
     "tgl_aplikasi": "2026-12-03T00:00:00",
     "foto_fp_7": "uc?export=view&id=",
-    "foto_cap_7": "uc?export=view&id="
+    "foto_cap_7": "uc?export=view&id=",
+    "tgl_estimasi_fgd": "2026-12-28T00:00:00"
   },
   "new_keys": [
     "petugas",
@@ -36,6 +38,8 @@
     "tgl_tanam",
     "tgl_aplikasi",
     "foto_fp_7",
-    "foto_cap_7"
+    "foto_cap_7",
+    "hp_petani",
+    "tgl_estimasi_fgd"
   ]
 }

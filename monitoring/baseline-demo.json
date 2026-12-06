@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T20:19:41Z",
- "schema_version": 4,
+ "generated_at": "2026-12-06T06:23:19Z",
+ "schema_version": 5,
  "sheets": {
   "Demo SS": {
    "file_id": "1r-zQjPc_zq8gK0rKVzeFcnZIcGDYuRA3TjtXcyjGH6g",
@@ -787,6 +787,84 @@
      "nomor_demo": "Gowa 1",
      "petugas": "Resky",
      "_hash": "50b0c1e1ab389a0501f81c01891f67f085d79930f2b91079b2a2364da7200f41"
+    }
+   }
+  }
+ },
+ "fgd": {
+  "Demo SS": {
+   "file_id": "1r-zQjPc_zq8gK0rKVzeFcnZIcGDYuRA3TjtXcyjGH6g",
+   "rows": {}
+  },
+  "Demo SS1": {
+   "file_id": "10LvebAU0WOKW6waN9wTY76G3L0-oFHVHRdbTRY7nt7I",
+   "rows": {
+    "51b40267": {
+     "id": "51b40267",
+     "petugas": "Ristono",
+     "user_email": "ristonopalembang@gmail.com",
+     "_hash": "5c5a9419ee79536585851f4f756951739110df29737c2f31c413dd7b31922fc9"
+    },
+    "63428c7e": {
+     "id": "63428c7e",
+     "petugas": "Cahyo",
+     "user_email": "sahatsimanjuntak9044@gmail.com",
+     "_hash": "f0b1f7227c20edb0f897a606befbfb4e84a7358be7c716d03d3edb833383898f"
+    },
+    "92618a45": {
+     "id": "92618a45",
+     "petugas": "Didik Setiawan",
+     "user_email": "didiksolidarity97@gmail.com",
+     "_hash": "b06d81c83b483aabfd23180de061023b91bb03540b3b6c5ac51f833a94eec0d9"
+    }
+   }
+  },
+  "Demo SS2": {
+   "file_id": "1sJGHBPkl02KQR9TnIwAHyoKbHLSyuGN6Dy1tWgSeYBQ",
+   "rows": {
+    "51b40267": {
+     "id": "51b40267",
+     "petugas": "Ristono",
+     "user_email": "ristonopalembang@gmail.com",
+     "_hash": "2c777a9ca5ccdd96ec3a1822160d8b4e1f7d054277d4a7be9a85c2cb4847c54f"
+    },
+    "63428c7e": {
+     "id": "63428c7e",
+     "petugas": "Cahyo",
+     "user_email": "sahatsimanjuntak9044@gmail.com",
+     "_hash": "a7fa55fac8d20da97ab8d09e89d386523f2cbc4ffe5c204a41a11c19a507df3c"
+    },
+    "92618a45": {
+     "id": "92618a45",
+     "petugas": "Didik Setiawan",
+     "user_email": "didiksolidarity97@gmail.com",
+     "_hash": "4b9cb25eb7ac58fac2e3c1eea08c4553603b539ae0fcb9c9e9ba74a18b70add0"
+    }
+   }
+  },
+  "Demo EJ": {
+   "file_id": "1oI4O-T3OHCrnIdLQAK_JjQAMpYc-4xf5m3OPN1XrDK0",
+   "rows": {
+    "eece2655": {
+     "id": "eece2655",
+     "petugas": "",
+     "user_email": "mahamerucreative101@gmail.com",
+     "_hash": "cacf6bd57acafa508ef5745534f9fee0bde25814684b909c54debbc76ae5ff52"
+    }
+   }
+  },
+  "Demo SUL": {
+   "file_id": "13FCZTPcuPSsZPdd2feFqVZKPUlA2dfbQhOLxSoG2HmM",
+   "rows": {}
+  },
+  "Demo Sul 2": {
+   "file_id": "1kNqo2Nikrhxx7wFO7QcDnpc2DNGgWEhBUr2PHxwZpXY",
+   "rows": {
+    "37249366": {
+     "id": "37249366",
+     "petugas": "admin",
+     "user_email": "demoherbisida@gmail.com",
+     "_hash": "87c8f86a38a3cf52a5c342ea83ec9735a9d91e7bc3c733124f03a8772a98a9b5"
     }
    }
   }

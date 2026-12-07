@@ -1,12 +1,12 @@
 {
   "sheet": "Demo SS2",
   "id": "bed83bf1",
-  "detected_at": "2026-12-01T20:21:32Z",
+  "detected_at": "2026-12-07T20:22:37Z",
   "fields": {
     "petugas": "Della",
     "nomor_demo": "Lamteng D 02",
     "id": "bed83bf1",
-    "lokasi": "Jl. Raya Manukan Wetan No.68-68 A, Manukan Wetan, Jawa Timur, Surabaya, Jawa Timur 60185, Indonesia",
+    "lokasi": "Muji Rahayu, Seputih Agung, Central Lampung Regency, Lampung, Indonesia",
     "koordinat": "-4.915962, 105.099328",
     "petani": "Suroto",
     "hp_petani": "085973680315",
@@ -36,8 +36,14 @@
     "cap_21_performa": "4",
     "disukai_21": "Plot Capreno",
     "alasan_21": "Secara visual hasilnya jauh lebih baik di bandingkan FP",
-    "komentar_21": "*Hasil evaluasi produk* 1. Plot capreno hasilnya lebih bersih di bandingkan dengan produk kompetitor  2. ⁠Pada plot capreno Rumput lulangan stuck pertumbuhannya dan mengering (seperti pada gambar A bawah) 3. ⁠Produk kompetitor banyak gulma yang tumbuh kembali (Seperti pada gambar B atas) 4. ⁠Tidak ada efek toxic pada tanaman baik produk kompetitor maupun produk capreno",
-    "komentar_petani": "Dilihat Dari visual hasilnya jauh lebih bagus di bandingkan dengan produk kompetitor, tidak ada toxic ke tanaman"
+    "komentar_21": "*Hasil evaluasi produk* 1. Plot capreno hasilnya lebih bersih di bandingkan dengan produk kompetitor  2. \u2060Pada plot capreno Rumput lulangan stuck pertumbuhannya dan mengering (seperti pada gambar A bawah) 3. \u2060Produk kompetitor banyak gulma yang tumbuh kembali (Seperti pada gambar B atas) 4. \u2060Tidak ada efek toxic pada tanaman baik produk kompetitor maupun produk capreno",
+    "komentar_petani": "Dilihat Dari visual hasilnya jauh lebih bagus di bandingkan dengan produk kompetitor, tidak ada toxic ke tanaman",
+    "tgl_estimasi_fgd": "2026-12-25T00:00:00",
+    "data_fgd": "Tutup",
+    "tgl_fgd": "2026-11-28T00:00:00",
+    "hasil_fgd_demo": "*Hasil Diskusi dengan Petani*\n\nBerdasarkan hasil diskusi bersama petani, diperoleh beberapa informasi sebagai berikut:\n\n*Jenis Gulma Dominan*\n   Berdasarkan pengalaman petani, jenis gulma yang cukup sulit dikendalikan pada area pertanaman jagung di wilayah tersebut adalah lulangan dan gelagah.\n\n*Kebiasaan Aplikasi Herbisida*\n   Petani umumnya melakukan aplikasi herbisida sebanyak dua kali dalam satu musim tanam, yaitu pada umur tanaman 15 HSA dan 25 HSA. Petani juga terbiasa menggunakan produk yang sama untuk kedua aplikasi tersebut. Sebagai contoh, apabila aplikasi pertama menggunakan Macerio, maka aplikasi kedua juga menggunakan produk Macerio.\n\n*Perbandingan Efikasi Produk*\n   Berdasarkan hasil pengamatan di lapangan, plot Capreno menunjukkan efikasi pengendalian gulma yang lebih baik dibandingkan produk kompetitor (Macerio). Hal ini terlihat dari kondisi lahan pada plot Capreno yang secara visual tampak lebih bersih dibandingkan plot pembanding.\n\n*Selektivitas terhadap Tanaman Jagung*\n   Selama pengamatan, tidak ditemukan gejala fitotoksisitas atau efek keracunan pada tanaman jagung, baik pada plot aplikasi Capreno maupun plot aplikasi produk kompetitor.\n\n*Kesimpulan*\nBerdasarkan hasil FGD dan pengamatan di lapangan, Capreno menunjukkan performa pengendalian gulma yang lebih baik dibandingkan produk pembanding Macerio. Hal ini ditunjukkan melalui nilai efikasi Capreno sebesar 4, sedangkan Macerio memperoleh nilai 2.\n\nDari sisi performa tanaman, kedua produk menunjukkan hasil yang sama dengan nilai 4. Selain itu, tidak ditemukan gejala fitotoksisitas pada kedua plot selama pengamatan.\n\nHasil FGD ini menunjukkan adanya potensi Capreno sebagai solusi pengendalian gulma pada pertanaman jagung, khususnya untuk menghadapi permasalahan gulma lulangan dan gelagah di wilayah Muji Rahayu, Seputih Agung.",
+    "foto_fgd_1": "Demo_Images/bed83bf1.Foto 1 FGD.101310.jpg",
+    "foto_fgd_2": "Demo_Images/bed83bf1.Foto 2 FGD.101310.jpg"
   },
   "new_keys": [
     "fp_21_umum",
@@ -49,6 +55,12 @@
     "disukai_21",
     "alasan_21",
     "komentar_21",
-    "komentar_petani"
+    "komentar_petani",
+    "data_fgd",
+    "tgl_fgd",
+    "hasil_fgd_demo",
+    "foto_fgd_1",
+    "foto_fgd_2",
+    "lokasi"
   ]
 }

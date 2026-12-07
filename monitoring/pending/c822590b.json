@@ -1,0 +1,26 @@
+{
+  "sheet": "Demo SUL",
+  "id": "c822590b",
+  "detected_at": "2026-12-07T20:22:37Z",
+  "fields": {
+    "petugas": "Wayan Adi",
+    "nomor_demo": "05",
+    "id": "c822590b",
+    "lokasi": "Desa Wanamukti Utara",
+    "petani": "Muridin",
+    "hp_petani": "085142855629",
+    "herbisida_fp": "Algojo",
+    "varietas": "NK7328s (Sumo sakti)",
+    "olah_tanah": "Tanpa olah tanah (menggunakan herbisida non selektif untuk land clearing)",
+    "pola_tanam": "Jagung - Jagung",
+    "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian , Cynodon dactylon / grinting , Rottboellia exaltata / branjangan , Euphorbia heterophylla",
+    "timing": "10-15",
+    "tgl_tanam": "2026-11-20T00:00:00",
+    "tgl_aplikasi": "2026-12-04T00:00:00",
+    "foto_fp_14": "thumbnail?id=",
+    "foto_cap_14": "thumbnail?id=",
+    "foto_cap_21": "thumbnail?id=",
+    "tgl_estimasi_fgd": "2026-12-30T00:00:00"
+  },
+  "new_keys": null
+}

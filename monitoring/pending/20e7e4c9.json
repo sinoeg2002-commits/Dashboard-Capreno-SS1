@@ -1,0 +1,25 @@
+{
+  "sheet": "Demo SUL",
+  "id": "20e7e4c9",
+  "detected_at": "2026-12-07T20:22:37Z",
+  "fields": {
+    "petugas": "Yayang",
+    "nomor_demo": "Bone Usa 01",
+    "id": "20e7e4c9",
+    "lokasi": "usa, bone",
+    "petani": "Andika",
+    "herbisida_fp": "PAG",
+    "varietas": "Bisi 18",
+    "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+    "pola_tanam": "Padi - Jagung",
+    "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian , Cynodon dactylon / grinting",
+    "timing": "10-15",
+    "tgl_tanam": "2026-11-23T00:00:00",
+    "tgl_aplikasi": "2026-12-07T00:00:00",
+    "foto_fp_14": "thumbnail?id=",
+    "foto_cap_14": "thumbnail?id=",
+    "foto_cap_21": "thumbnail?id=",
+    "tgl_estimasi_fgd": "2027-01-02T00:00:00"
+  },
+  "new_keys": null
+}

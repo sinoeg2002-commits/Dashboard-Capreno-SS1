@@ -1,0 +1,35 @@
+{
+ "sheet": "Demo SUL",
+ "id": "da002762",
+ "detected_at": "2026-12-08T20:19:07Z",
+ "fields": {
+  "petugas": "Arjuna",
+  "nomor_demo": "04",
+  "id": "da002762",
+  "koordinat": "-5.512582, 119.894388",
+  "petani": "Mancu",
+  "hp_petani": "085299948319",
+  "timing": "10-15",
+  "tgl_tanam": "2026-11-29T00:00:00",
+  "tgl_aplikasi": "2026-12-08T00:00:00",
+  "foto_fp_14": "thumbnail?id=",
+  "foto_cap_14": "thumbnail?id=",
+  "foto_cap_21": "thumbnail?id=",
+  "tgl_estimasi_fgd": "2027-01-08T00:00:00"
+ },
+ "new_keys": [
+  "petugas",
+  "nomor_demo",
+  "id",
+  "koordinat",
+  "petani",
+  "hp_petani",
+  "timing",
+  "tgl_tanam",
+  "tgl_aplikasi",
+  "foto_fp_14",
+  "foto_cap_14",
+  "foto_cap_21",
+  "tgl_estimasi_fgd"
+ ]
+}

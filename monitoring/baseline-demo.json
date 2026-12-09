@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:19:07Z",
+ "generated_at": "2026-12-09T20:19:35Z",
  "schema_version": 5,
  "sheets": {
   "Demo SS": {
@@ -338,7 +338,7 @@
      "id": "8fefb8e9",
      "nomor_demo": "OKU R 02",
      "petugas": "Rio Junaidi",
-     "_hash": "5719e39956dc6d9224cabdea148cd2238cc3a2684e1838abe354adc4e1e45425"
+     "_hash": "4312edafc8a2579e96abd1cba460c8e35f13d60644321093423f84a82b91c2c1"
     },
     "abeda7ab": {
      "id": "abeda7ab",
@@ -830,6 +830,12 @@
      "foto_cap_21": "thumbnail?id=",
      "tgl_estimasi_fgd": "2027-01-08T00:00:00",
      "_hash": "13b776cf425c050cc7c13ca6bc6d59301c56ee9f3deb22844a3187cc833e1f4a"
+    },
+    "8fee2384": {
+     "id": "8fee2384",
+     "nomor_demo": "Wajo 04",
+     "petugas": "Risman",
+     "_hash": "b17d12df2bd3d302fde8f40dc27d76c59c45c49ba9494367dc535247a2b52f82"
     }
    }
   },

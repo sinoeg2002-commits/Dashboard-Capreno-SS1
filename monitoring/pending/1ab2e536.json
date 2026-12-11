@@ -1,0 +1,28 @@
+{
+  "sheet": "Demo SS",
+  "id": "1ab2e536",
+  "detected_at": "2026-12-11T20:19:36Z",
+  "fields": {
+    "petugas": "Afriza Adya",
+    "nomor_demo": "03",
+    "id": "1ab2e536",
+    "lokasi": "Labuhan Ratu, Kec. Kedaton, Kota Bandar Lampung, Lampung, Indonesia",
+    "koordinat": "-5.165471, 105.683352",
+    "petani": "Tyo andika",
+    "hp_petani": "085669526471",
+    "herbisida_fp": "Kayabas",
+    "varietas": "NK7328 (Sumo)",
+    "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+    "pola_tanam": "Padi - Jagung",
+    "gulma_sulit": "Cyperus rotundus / tekian",
+    "timing": "10-15",
+    "tgl_tanam": "2026-11-22T00:00:00",
+    "tgl_aplikasi": "2026-12-11T00:00:00",
+    "foto_fp_21": "uc?export=view&id=",
+    "foto_cap_21": "uc?export=view&id=",
+    "tgl_estimasi_fgd": "2027-01-30T00:00:00"
+  },
+  "new_keys": [
+    "(demo baru)"
+  ]
+}

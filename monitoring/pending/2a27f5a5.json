@@ -1,0 +1,20 @@
+{
+  "sheet": "Demo SUL",
+  "id": "2a27f5a5",
+  "detected_at": "2026-12-14T20:18:54Z",
+  "fields": {
+    "petugas": "Irham",
+    "id": "2a27f5a5",
+    "timing": "10-15",
+    "tgl_tanam": "2026-12-01T00:00:00",
+    "tgl_aplikasi": "2026-12-12T00:00:00",
+    "foto_fp_14": "thumbnail?id=",
+    "foto_cap_14": "thumbnail?id=",
+    "foto_cap_21": "thumbnail?id=",
+    "tgl_estimasi_fgd": "2027-01-10T00:00:00",
+    "data_fgd": "Tutup"
+  },
+  "new_keys": [
+    "(demo baru)"
+  ]
+}

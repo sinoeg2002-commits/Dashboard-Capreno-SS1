@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS",
   "id": "a0fb6f58",
-  "detected_at": "2026-12-07T20:22:37Z",
+  "detected_at": "2026-12-15T20:21:18Z",
   "fields": {
     "petugas": "Hendrik Putra Remaja",
     "nomor_demo": "Hendrik, 02",
@@ -31,16 +31,25 @@
     "cap_14_khusus": "4",
     "cap_14_performa": "3",
     "disukai_14": "Plot Capreno",
+    "fp_21_umum": "3",
+    "fp_21_khusus": "3",
+    "fp_21_performa": "4",
+    "cap_21_umum": "4",
+    "cap_21_khusus": "4",
+    "cap_21_performa": "3",
+    "disukai_21": "Plot Capreno",
     "foto_fp_21": "uc?export=view&id=",
     "foto_cap_21": "uc?export=view&id=",
     "foto_cap_0": "Foto di atas menunjukkan aplikasi produk",
     "tgl_estimasi_fgd": "2027-01-03T00:00:00"
   },
   "new_keys": [
-    "fp_14_umum",
-    "cap_14_umum",
-    "cap_14_khusus",
-    "cap_14_performa",
-    "disukai_14"
+    "fp_21_umum",
+    "fp_21_khusus",
+    "fp_21_performa",
+    "cap_21_umum",
+    "cap_21_khusus",
+    "cap_21_performa",
+    "disukai_21"
   ]
 }

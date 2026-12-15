@@ -1,950 +1,1087 @@
 {
- "generated_at": "2026-12-14T20:18:54Z",
- "schema_version": 5,
- "sheets": {
-  "Demo SS": {
-   "file_id": "1r-zQjPc_zq8gK0rKVzeFcnZIcGDYuRA3TjtXcyjGH6g",
-   "rows": {
-    "89d81f73": {
-     "id": "89d81f73",
-     "nomor_demo": "Lamsel DA 01",
-     "petugas": "Dwi Aprianto",
-     "_hash": "aba591bba58ce51f1e920b37a968f06e31b271889696154950950e624ec1b06d"
+  "generated_at": "2026-12-15T20:21:18Z",
+  "schema_version": 5,
+  "sheets": {
+    "Demo SS": {
+      "file_id": "1r-zQjPc_zq8gK0rKVzeFcnZIcGDYuRA3TjtXcyjGH6g",
+      "rows": {
+        "89d81f73": {
+          "id": "89d81f73",
+          "nomor_demo": "Lamsel DA 01",
+          "petugas": "Dwi Aprianto",
+          "_hash": "aba591bba58ce51f1e920b37a968f06e31b271889696154950950e624ec1b06d"
+        },
+        "25bb3548": {
+          "id": "25bb3548",
+          "nomor_demo": "Lamsel DA 02",
+          "petugas": "Dwi Aprianto",
+          "_hash": "6f420c1ae96601c749b77182875a39d50c229d0dc27fe2e03fd68016d0a672f0"
+        },
+        "547239cf": {
+          "id": "547239cf",
+          "nomor_demo": "Lamsel AS 02",
+          "petugas": "Anto Suwanto",
+          "_hash": "20cf14cd5d6286b856ca1bec3090da9fcdf8a189b4949f8d05cbf3d5ad59dea8"
+        },
+        "65e3c88c": {
+          "id": "65e3c88c",
+          "nomor_demo": "Lamsel AS 03",
+          "petugas": "Anto Suwanto",
+          "_hash": "6038a71b2b94959beba9bae7b79b074a2a94bfc418fe01271d4b30c185e4a9e5"
+        },
+        "e9a91d99": {
+          "id": "e9a91d99",
+          "nomor_demo": "Lamtim AA 01",
+          "petugas": "Afriza Adya",
+          "_hash": "973bc97ffb0747757dc9e6a5241026110f4d6bee684cbdda207364bfb394f6a8"
+        },
+        "b23bcbd0": {
+          "id": "b23bcbd0",
+          "nomor_demo": "Lamteng H 01",
+          "petugas": "Hendrik Putra Remaja",
+          "_hash": "8dbb5be7527984b79e8af814d8165ff9944c205489e6f089265f82c96067fbca"
+        },
+        "7f56a6c4": {
+          "id": "7f56a6c4",
+          "nomor_demo": "Lamteng H 02",
+          "petugas": "Hendrik Putra Remaja",
+          "_hash": "37aa3da11cf9f7e8106fa672efb96bb544cd0a935d0fdfbaab55d000d54f7f04"
+        },
+        "e6e73b63": {
+          "id": "e6e73b63",
+          "nomor_demo": "Pesawaran DA 01",
+          "petugas": "Dwi Aprianto",
+          "_hash": "46660cc62359250f8a2f5408b6a0bb63fa55f57f975fc0388cd7e9e70660853b"
+        },
+        "a8f024fc": {
+          "id": "a8f024fc",
+          "nomor_demo": "DA 01 Tj. Bintang (Trimulyo)",
+          "petugas": "Dwi Aprianto",
+          "_hash": "b7b80ab174c0e1f2ea9663b00efc0e5ace5a398d3162ab94ce73e666b652e411"
+        },
+        "fbfb747f": {
+          "id": "fbfb747f",
+          "nomor_demo": "DA 02 Tj. Bintang (Sinar Ogan)",
+          "petugas": "Dwi Aprianto",
+          "_hash": "e6bf8bf91f1e75156603599a5d05b358fc81f1efed0fac192f336e3c16a61c01"
+        },
+        "d11e04f7": {
+          "id": "d11e04f7",
+          "nomor_demo": "DA 03 Katibung (Bumi Rahayu)",
+          "petugas": "Dwi Aprianto",
+          "_hash": "6558fb826cb2c9bc343523a238a4e042f774233855be5f9fb9460acb112c5049"
+        },
+        "8aad14c0": {
+          "id": "8aad14c0",
+          "nomor_demo": "DA 03 Negeri Katon (Sidomulyo)",
+          "petugas": "Dwi Aprianto",
+          "_hash": "f12549982433f6cc581104bf9cdc498e6693460e927b1c481cfc7673d77c7160"
+        },
+        "14fd8215": {
+          "id": "14fd8215",
+          "nomor_demo": "DA 05 Trirahayu",
+          "petugas": "Dwi Aprianto",
+          "_hash": "3d04ea2560938f3182ab4fe63cff9f733b36fabb1dfa4d0cbb94a3eac4439165"
+        },
+        "4e03451c": {
+          "id": "4e03451c",
+          "nomor_demo": "01",
+          "petugas": "Lutfi Fauzi",
+          "_hash": "ae9812a9bdddcc98497d62efcbee1c677dbaeb0c62b38622c2de7ec30d2bd3f7"
+        },
+        "398dcf8d": {
+          "id": "398dcf8d",
+          "nomor_demo": "DA 06 Jati Agung",
+          "petugas": "Dwi Aprianto",
+          "_hash": "75e5b09f7f5c17a6d00ffb9bf24a282a52df18116265e853ae58a6fddd7f6647"
+        },
+        "6728f052": {
+          "id": "6728f052",
+          "nomor_demo": "DA 07 Jati Agung (Gedung Agung)",
+          "petugas": "Dwi Aprianto",
+          "_hash": "6b45e9a934134603b44ae544d405ae004228de5179b0b54c86e7b52c2a7fcb2e"
+        },
+        "fa391278": {
+          "id": "fa391278",
+          "nomor_demo": "LamSel- SS- AS- 01",
+          "petugas": "Anto Suwanto",
+          "_hash": "0ff43c265893a4edfb4182f20998973359c5890d3db2c74e39ba83f51af8d3f3"
+        },
+        "d747612f": {
+          "id": "d747612f",
+          "nomor_demo": "02",
+          "petugas": "Lutfi Fauzi",
+          "_hash": "00cdcb061d2293083c23fffaac23d4f88072ed8bc9058ba6eb34946fadf89f1b"
+        },
+        "3f3d97e3": {
+          "petugas": "Hendrik Putra Remaja",
+          "nomor_demo": "HENDRIK - 01",
+          "id": "3f3d97e3",
+          "lokasi": "Binakarya Utama",
+          "koordinat": "-4.799436, 105.584409",
+          "petani": "Masrukin",
+          "hp_petani": "087779566892",
+          "herbisida_fp": "Macerio",
+          "varietas": "NK6172 (Perkasa)",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian , Cynodon dactylon / grinting , Rottboellia exaltata / branjangan , Euphorbia heterophylla",
+          "timing": "10-15",
+          "tgl_tanam": "2026-11-08T00:00:00",
+          "tgl_aplikasi": "2026-11-25T00:00:00",
+          "fp_7_umum": "3",
+          "fp_7_khusus": "2",
+          "fp_7_performa": "3",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "3",
+          "cap_7_performa": "4",
+          "disukai_7": "Plot Capreno",
+          "alasan_7": "Gulmanya bersih",
+          "disukai_14": "Plot Capreno",
+          "foto_fp_21": "uc?export=view&id=",
+          "foto_cap_21": "uc?export=view&id=",
+          "tgl_estimasi_fgd": "2027-01-03T00:00:00",
+          "_hash": "0717ea47a233def7ce20fc96e0ebb8ee395340e842df969a02df08ec8c10f6f3"
+        },
+        "a0fb6f58": {
+          "petugas": "Hendrik Putra Remaja",
+          "nomor_demo": "Hendrik, 02",
+          "id": "a0fb6f58",
+          "lokasi": "Bina karya jaya kec putra rumbia",
+          "koordinat": "-4.799945, 105.568647",
+          "petani": "Toro",
+          "hp_petani": "081271039545",
+          "herbisida_fp": "Convey",
+          "varietas": "Dk 79C",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian , Cynodon dactylon / grinting , Rottboellia exaltata / branjangan , Euphorbia heterophylla",
+          "timing": "10-15",
+          "tgl_tanam": "2026-11-07T00:00:00",
+          "tgl_aplikasi": "2026-11-25T00:00:00",
+          "fp_7_umum": "4",
+          "fp_7_khusus": "2",
+          "fp_7_performa": "3",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "4",
+          "cap_7_performa": "3",
+          "disukai_7": "Plot Capreno",
+          "alasan_7": "Lahan lebih bersih bebas dari gulma",
+          "fp_14_umum": "3",
+          "cap_14_umum": "4",
+          "cap_14_khusus": "4",
+          "cap_14_performa": "3",
+          "disukai_14": "Plot Capreno",
+          "fp_21_umum": "3",
+          "fp_21_khusus": "3",
+          "fp_21_performa": "4",
+          "cap_21_umum": "4",
+          "cap_21_khusus": "4",
+          "cap_21_performa": "3",
+          "disukai_21": "Plot Capreno",
+          "foto_fp_21": "uc?export=view&id=",
+          "foto_cap_21": "uc?export=view&id=",
+          "foto_cap_0": "Foto di atas menunjukkan aplikasi produk",
+          "tgl_estimasi_fgd": "2027-01-03T00:00:00",
+          "_hash": "a368357003f57138dfc631f18d2ae737b7b38f45ec4616ff14bd8ffba9a7e2a3"
+        },
+        "5468fe88": {
+          "id": "5468fe88",
+          "nomor_demo": "02",
+          "petugas": "Afriza Adya",
+          "_hash": "7eaba210074b1fa55d94fc1840cd5210727114caed8837c50ec184f96db04b7d"
+        },
+        "da0a6347": {
+          "id": "da0a6347",
+          "nomor_demo": "",
+          "petugas": "",
+          "_hash": "edf0322000c5f485f6bfcb057bf4c034a914257ea61d78280b672328ba8c2b40"
+        },
+        "0ccc5707": {
+          "id": "0ccc5707",
+          "_hash": "ae0d4f4f6e574bf8d16f74190e1191347c7130622e5b29d84af7a94653e0c17b"
+        },
+        "b33db7b7": {
+          "petugas": "Hendrik Putra Remaja",
+          "nomor_demo": "03",
+          "id": "b33db7b7",
+          "lokasi": "Tugu payung",
+          "koordinat": "-4.772804, 105.598815",
+          "petani": "Sugeng",
+          "hp_petani": "085835672479",
+          "herbisida_fp": "Alamor",
+          "varietas": "Dk 79C",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian , Cynodon dactylon / grinting , Rottboellia exaltata / branjangan , Euphorbia heterophylla",
+          "timing": "10-15",
+          "tgl_tanam": "2026-11-23T00:00:00",
+          "tgl_aplikasi": "2026-12-08T00:00:00",
+          "foto_fp_21": "uc?export=view&id=",
+          "foto_cap_21": "uc?export=view&id=",
+          "foto_cap_0": "Foto pada saat aplikasi",
+          "tgl_estimasi_fgd": "1970-02-10T00:00:00",
+          "_hash": "e1a9e93106977cb364d75e2c283e1554b91592e2f3965c3a34e775d4acd562a0"
+        },
+        "1ab2e536": {
+          "id": "1ab2e536",
+          "nomor_demo": "03",
+          "petugas": "Afriza Adya",
+          "_hash": "029cab4f2935aba6d5d3705e6d7cb92bd315811d9816f6aa1ad322bf04fc5679"
+        }
+      }
     },
-    "25bb3548": {
-     "id": "25bb3548",
-     "nomor_demo": "Lamsel DA 02",
-     "petugas": "Dwi Aprianto",
-     "_hash": "6f420c1ae96601c749b77182875a39d50c229d0dc27fe2e03fd68016d0a672f0"
+    "Demo SS1": {
+      "file_id": "10LvebAU0WOKW6waN9wTY76G3L0-oFHVHRdbTRY7nt7I",
+      "rows": {
+        "d6a3aed9": {
+          "id": "d6a3aed9",
+          "nomor_demo": "Banyuasin R 06",
+          "petugas": "Ristono",
+          "_hash": "013fd9ede44a4a6a1f91da17451f06e4a250a19e31d80c4bbb9becb7f0cad204"
+        },
+        "d96134e2": {
+          "id": "d96134e2",
+          "nomor_demo": "Banyuasin A 05",
+          "petugas": "Ari",
+          "_hash": "d02e13274fdf283bebba03f86da6cdd5887e662939a756ff71416ac4e4183285"
+        },
+        "136adabb": {
+          "id": "136adabb",
+          "nomor_demo": "Banyuasin A 04",
+          "petugas": "Ari",
+          "_hash": "51241957360028e9acb23f87a2f7eb958b29be35eb0b15e3be0e5ede11d5938c"
+        },
+        "380f86b9": {
+          "id": "380f86b9",
+          "nomor_demo": "OKUS R 01",
+          "petugas": "Roni",
+          "_hash": "c5c2d99b3eb0a7db28f89da8cc48cf6069cd0bbc0fb4ec8aa6d295c6ec34d578"
+        },
+        "7237b806": {
+          "id": "7237b806",
+          "nomor_demo": "OKUS R 02",
+          "petugas": "Roni",
+          "_hash": "aa12f12a34f93df1c6f643b71cfd58479d04a7a58c8789c4d26c3cdf2f65fed5"
+        },
+        "f731b0c1": {
+          "id": "f731b0c1",
+          "nomor_demo": "Banyuasin C 02",
+          "petugas": "Cahyo",
+          "_hash": "2a2ecd3830672c1329f1e94bb4bead6a501ecb95df7f80da69f336b43a9f010a"
+        },
+        "e0a126f3": {
+          "id": "e0a126f3",
+          "nomor_demo": "Banyuasin D 01",
+          "petugas": "Didik Setiawan",
+          "_hash": "e02733a81cd8cf6a52949fb7c2e47597ab52e08d229907f918bc47e2a973a1b2"
+        },
+        "e8cb974f": {
+          "id": "e8cb974f",
+          "nomor_demo": "OKUT R 03",
+          "petugas": "Roni",
+          "_hash": "7de6513050cc823256eeb1cf7a846605bd87e66441b561cbe5637eb47210b58d"
+        },
+        "9fab34d2": {
+          "id": "9fab34d2",
+          "nomor_demo": "Banyuasin C 03",
+          "petugas": "Cahyo",
+          "_hash": "dafb53a85d399ac5063235cb5b8fc99ab2c86f670611f95c157c06dc707c97ff"
+        },
+        "eb07109e": {
+          "id": "eb07109e",
+          "nomor_demo": "Banyuasin A 07",
+          "petugas": "Ari",
+          "_hash": "ddb850d67cdc1c7479ec5925f95c217d8e2b24e73e62d313edcd80cdadc6bd71"
+        },
+        "89d81f73": {
+          "id": "89d81f73",
+          "nomor_demo": "Banyuasin A 09",
+          "petugas": "Ari",
+          "_hash": "227aae40a3e04592cde9796090a0052530401cb53f3c75675905a3d523b50ece"
+        },
+        "nomor:Lamsel DA 01": {
+          "nomor_demo": "Lamsel DA 01",
+          "petugas": "Dwi Aprianto",
+          "_hash": "63be7170b641cacf9e01a3d493f3c29f912b3a30b7e82cc188dfce607b2a2414"
+        },
+        "25bb3548": {
+          "id": "25bb3548",
+          "nomor_demo": "Lamsel DA 02",
+          "petugas": "Dwi Aprianto",
+          "_hash": "6c2a772f282d08e64c952460a22a027b1ed2fd49a663b631aabfbe0316e02718"
+        },
+        "547239cf": {
+          "id": "547239cf",
+          "nomor_demo": "Lamsel AS 02",
+          "petugas": "Anto Suwanto",
+          "_hash": "ae8d35825c8964d6445f4c7c00f3761dd90c83fe4460d51e1669526eb78790e3"
+        },
+        "65e3c88c": {
+          "id": "65e3c88c",
+          "nomor_demo": "Lamsel AS 03",
+          "petugas": "Anto Suwanto",
+          "_hash": "da19d1e4039e8b0ee02ec1c12c98e46d6c05318665108971efd80ca63ca2d0a5"
+        },
+        "e9a91d99": {
+          "id": "e9a91d99",
+          "nomor_demo": "Lamtim AA 01",
+          "petugas": "Afriza Adya",
+          "_hash": "0f7be97d8e1b6839d0a458976fd4bd143c2a3d7b34d68f60f620eb7ff1f84329"
+        },
+        "b23bcbd0": {
+          "id": "b23bcbd0",
+          "nomor_demo": "Lamteng H 01",
+          "petugas": "Hendrik Putra Remaja",
+          "_hash": "e566a2ec9c9e39902ce9c8aa4fea9ec3c4e1e144f67eae58e39786fda7372833"
+        },
+        "7f56a6c4": {
+          "id": "7f56a6c4",
+          "nomor_demo": "Lamteng H 02",
+          "petugas": "Hendrik Putra Remaja",
+          "_hash": "07770dce6786939a8c843ecc8a0bf45324726c44f708742979a4ef8c19c24d08"
+        },
+        "e6e73b63": {
+          "id": "e6e73b63",
+          "nomor_demo": "Pesawaran DA 01",
+          "petugas": "Dwi Aprianto",
+          "_hash": "8b187cee67bc2d3967ee1cc3bce5994690137dc339c86f75174dbeb047f9005d"
+        },
+        "ce09ee0f": {
+          "id": "ce09ee0f",
+          "nomor_demo": "Lamput K 01",
+          "petugas": "Ir. Agung",
+          "_hash": "24f9f2c9747929ad92ba4f7f3d9fd8f48c2932cc9ad7b63f8ebc89b64830a469"
+        },
+        "e7797d6d": {
+          "id": "e7797d6d",
+          "nomor_demo": "OKI W 01",
+          "petugas": "Warma saefudin",
+          "_hash": "294146fd86fcc154260dd67b5fa7169062fac3e66d460c2bb29045d6765a4676"
+        },
+        "55a111d6": {
+          "id": "55a111d6",
+          "nomor_demo": "OKUS R 04",
+          "petugas": "Roni",
+          "_hash": "df2f927568d64ed179542772f9bec70eb18459852a53699bd999868d3bb00b62"
+        }
+      }
     },
-    "547239cf": {
-     "id": "547239cf",
-     "nomor_demo": "Lamsel AS 02",
-     "petugas": "Anto Suwanto",
-     "_hash": "20cf14cd5d6286b856ca1bec3090da9fcdf8a189b4949f8d05cbf3d5ad59dea8"
+    "Demo SS2": {
+      "file_id": "1sJGHBPkl02KQR9TnIwAHyoKbHLSyuGN6Dy1tWgSeYBQ",
+      "rows": {
+        "ce09ee0f": {
+          "id": "ce09ee0f",
+          "nomor_demo": "Lamput K 01",
+          "petugas": "Ir. Agung",
+          "_hash": "24f9f2c9747929ad92ba4f7f3d9fd8f48c2932cc9ad7b63f8ebc89b64830a469"
+        },
+        "e7797d6d": {
+          "id": "e7797d6d",
+          "nomor_demo": "OKI W 01",
+          "petugas": "Warma saefudin",
+          "_hash": "294146fd86fcc154260dd67b5fa7169062fac3e66d460c2bb29045d6765a4676"
+        },
+        "bfce7aa3": {
+          "id": "bfce7aa3",
+          "nomor_demo": "Lamteng D 01",
+          "petugas": "Della",
+          "_hash": "90156c998de6223f5a1be77e671e8d610fc2b87cab908949b2629d1b33e67d0f"
+        },
+        "bed83bf1": {
+          "id": "bed83bf1",
+          "nomor_demo": "Lamteng D 02",
+          "petugas": "Della",
+          "_hash": "5b48b8c4b23034323144653b36a0c7fc1dd2f507c8ef4c6a3d6ccac674a28177"
+        },
+        "8a5d99b4": {
+          "id": "8a5d99b4",
+          "nomor_demo": "OKU R 01",
+          "petugas": "Rio Junaidi",
+          "_hash": "6ef8f66e15a3be3a203c484c18c2bf252835263845cf13f17fcc025810aa1daf"
+        },
+        "8fefb8e9": {
+          "petugas": "Rio Junaidi",
+          "nomor_demo": "OKU R 02",
+          "id": "8fefb8e9",
+          "lokasi": "Kec. Belitang II, Kabupaten Ogan Komering Ulu Timur, Sumatera Selatan, Indonesia",
+          "koordinat": "-4.070070, 104.698690",
+          "petani": "Simun",
+          "hp_petani": "082385552398",
+          "herbisida_fp": "Sutrazin",
+          "varietas": "Bisi 18",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Padi - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan",
+          "timing": "10-15",
+          "tgl_tanam": "2026-10-19T00:00:00",
+          "tgl_aplikasi": "2026-11-04T00:00:00",
+          "fp_7_umum": "3",
+          "fp_7_khusus": "3",
+          "fp_7_performa": "3",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "4",
+          "cap_7_performa": "4",
+          "disukai_7": "Plot Capreno",
+          "alasan_7": "Gulma banyak mati",
+          "foto_fp_7": "uc?export=view&id=",
+          "foto_cap_7": "uc?export=view&id=",
+          "fp_14_umum": "3",
+          "fp_14_khusus": "3",
+          "fp_14_performa": "3",
+          "cap_14_umum": "4",
+          "cap_14_khusus": "4",
+          "cap_14_performa": "4",
+          "disukai_14": "Plot Capreno",
+          "alasan_14": "Tanaman tumbuh subur dan gulma nyaris mati semua",
+          "fp_21_umum": "3",
+          "fp_21_khusus": "3",
+          "fp_21_performa": "3",
+          "cap_21_umum": "4",
+          "cap_21_khusus": "4",
+          "cap_21_performa": "4",
+          "disukai_21": "Plot Capreno",
+          "alasan_21": "Gulma bersih.. Tumbuh normal",
+          "komentar_21": "Gulma nyaris bersih",
+          "komentar_petani": "Gulma fp lebih banyak tumbuh",
+          "tgl_estimasi_fgd": "2026-12-09T00:00:00",
+          "data_fgd": "Buka",
+          "tgl_fgd": "2026-12-09T00:00:00",
+          "hasil_fgd_demo": "Petani lebih puas melihat hasil plot A (capreno) gulma lebih bersih dibanding plot B (sutrazin) serangan gulma kembali tumbuh lebat. Setelah usia 50 hst",
+          "foto_fgd_1": "Demo_Images/8fefb8e9.Foto 1 FGD.020055.jpg",
+          "foto_fgd_2": "Demo_Images/8fefb8e9.Foto 2 FGD.020055.jpg",
+          "_hash": "57a49f46edde2b9484db4c0392e79f601ad313c7d9672dd5c7cf0bc83f267fd2"
+        },
+        "abeda7ab": {
+          "id": "abeda7ab",
+          "nomor_demo": "OKU R 03",
+          "petugas": "Rio Junaidi",
+          "_hash": "706fa8dd74b282f9a1e91b8ae48989b9c1ba1346c3b8a8cabade0e02b85d3a35"
+        },
+        "059b2311": {
+          "id": "059b2311",
+          "nomor_demo": "Lamteng D 03",
+          "petugas": "Della",
+          "_hash": "5e6a7156aa24d0e28fd3713d8410bd1695a6db23c7436bc5c74f90d904e25f1c"
+        },
+        "44cd0394": {
+          "id": "44cd0394",
+          "nomor_demo": "02",
+          "petugas": "Ir. Agung",
+          "_hash": "cb64c07dd242dd201d97da8659d4cec9bb9ba768fcc69943c71147f582e9c5b0"
+        },
+        "19dd4a4b": {
+          "id": "19dd4a4b",
+          "nomor_demo": "04",
+          "petugas": "Della",
+          "_hash": "9e9de9786e1f9ae53549d660dfb2b7a73ce8d3ba07d8889b7198c2fc644554e4"
+        },
+        "8b3b0d93": {
+          "petugas": "Della",
+          "nomor_demo": "05",
+          "id": "8b3b0d93",
+          "lokasi": "Muji Rahayu, Seputih Agung, Central Lampung Regency, Lampung, Indonesia",
+          "koordinat": "-4.921260, 105.104287",
+          "petani": "Saryanto",
+          "hp_petani": "081366828642",
+          "herbisida_fp": "Macerio",
+          "varietas": "P27",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Cyperus rotundus / tekian , Cynodon dactylon / grinting",
+          "timing": "10-15",
+          "tgl_tanam": "2026-11-20T00:00:00",
+          "tgl_aplikasi": "2026-12-03T00:00:00",
+          "fp_7_umum": "3",
+          "fp_7_khusus": "2",
+          "fp_7_performa": "3",
+          "cap_7_umum": "3",
+          "cap_7_khusus": "3",
+          "cap_7_performa": "3",
+          "disukai_7": "Plot Capreno",
+          "alasan_7": "Gulmanya lebih bersih di banding plot kompetitor",
+          "foto_fp_7": "uc?export=view&id=",
+          "foto_cap_7": "uc?export=view&id=",
+          "tgl_estimasi_fgd": "2026-12-28T00:00:00",
+          "_hash": "ba5189ed5b83c92d10ef8d23ec3cc6ae033d74c04651ae70c8095f16103fbbc8"
+        }
+      }
     },
-    "65e3c88c": {
-     "id": "65e3c88c",
-     "nomor_demo": "Lamsel AS 03",
-     "petugas": "Anto Suwanto",
-     "_hash": "6038a71b2b94959beba9bae7b79b074a2a94bfc418fe01271d4b30c185e4a9e5"
+    "Demo EJ": {
+      "file_id": "1oI4O-T3OHCrnIdLQAK_JjQAMpYc-4xf5m3OPN1XrDK0",
+      "rows": {
+        "20c2d658": {
+          "id": "20c2d658",
+          "nomor_demo": "Tuban 01",
+          "petugas": "TRIANTO",
+          "_hash": "29b7602ee5b3b6afa81e3aae35bfdd28e3a4ffbd93b94dc03f79cfe057fc1cbb"
+        },
+        "53cb1979": {
+          "id": "53cb1979",
+          "nomor_demo": "Lombok 01",
+          "petugas": "Junaedi",
+          "_hash": "5a1fce6f7b65b30fdb2b25545c8887b0e4fdb049961ec9232c60b0fcd9511c70"
+        },
+        "17544949": {
+          "id": "17544949",
+          "nomor_demo": "Lombok 02",
+          "petugas": "Junaedi",
+          "_hash": "e2b1166df4c3098562bb1340de21e7d8a75468fb7d9688a6751d0aa38c4e982c"
+        },
+        "e673868a": {
+          "id": "e673868a",
+          "nomor_demo": "Lamongan 01",
+          "petugas": "88c4870e",
+          "_hash": "22fbea96f89138127a300875b40ed25eb1b4717ec27ee293288155eb993be586"
+        },
+        "15f380ab": {
+          "id": "15f380ab",
+          "nomor_demo": "Blitar 01",
+          "petugas": "EGA Wisnu",
+          "_hash": "78ede430c7a07bc6a92b6007014e419fe6bff8f335fa4a3e8245687b98ccafbb"
+        },
+        "70e838b0": {
+          "id": "70e838b0",
+          "nomor_demo": "Tuban 02",
+          "petugas": "TRIANTO",
+          "_hash": "15093412633168282bac04398dd6eb9e52104076115033d98926b386e5745c1e"
+        },
+        "9cc10d48": {
+          "id": "9cc10d48",
+          "nomor_demo": "Bojonegoro 01",
+          "petugas": "Moh Rizki Kurniawan",
+          "_hash": "2ce3c05dad8b5067aaa8e4c8044989bc9969cba9b42811678367b0b2e5c21111"
+        },
+        "aedab0e4": {
+          "id": "aedab0e4",
+          "nomor_demo": "Jombang 01",
+          "petugas": "Helmy Octavian",
+          "_hash": "2644da5cce3c4c9b91e0af17d4152a8ac82d4ec4a062a172cb55f5788ae327d7"
+        },
+        "6cd6ac41": {
+          "id": "6cd6ac41",
+          "nomor_demo": "Labangka 01",
+          "petugas": "Andika Sukma B",
+          "_hash": "eceaff7ed4bf2d83add735bdece7a962ca2e813123d30391da84d0be0efc659f"
+        },
+        "1745bb7a": {
+          "id": "1745bb7a",
+          "nomor_demo": "Labangka 02",
+          "_hash": "ecb9172c05922420ee539981593632f30c36d6356dd9e8b417bcb47ba4550058"
+        },
+        "738d8f54": {
+          "id": "738d8f54",
+          "nomor_demo": "Banyuwangi 02",
+          "petugas": "Ikhwanudin",
+          "_hash": "1a47cdb11837598c2b0be8497570814a6a49a9f7ed170f7682fee993d09dafe9"
+        },
+        "b3a2f865": {
+          "id": "b3a2f865",
+          "nomor_demo": "Banyuwangi 01",
+          "petugas": "Siswanto",
+          "_hash": "4e4e1bb8636426ecd114246f09caf84f619e4925a52723df6e04b49c78fea189"
+        },
+        "989569b2": {
+          "id": "989569b2",
+          "nomor_demo": "Dompu 01",
+          "petugas": "a6cde6a0",
+          "_hash": "8bdc7f8519d7b5aa2514b1d969c6c2c8749c978d657caff523dee38620d924ac"
+        },
+        "1ac9551b": {
+          "id": "1ac9551b",
+          "nomor_demo": "Pasuruan 01",
+          "petugas": "Akhmad Amri",
+          "_hash": "03784c414492dec143b9fc6495de8b559be7b9033c8c1bff8518fb4e447b1d0c"
+        },
+        "034fc536": {
+          "id": "034fc536",
+          "nomor_demo": "Blitar 02",
+          "petugas": "EGA Wisnu",
+          "_hash": "e793a5f376c80d0ee4a197ea366c3772d3b528b693d9c5e74fca648e44bc5edb"
+        },
+        "16315766": {
+          "id": "16315766",
+          "nomor_demo": "Lumajang 01",
+          "petugas": "Suryadi",
+          "_hash": "9b9aa1a7920a98e1a30f5285b01a8f2159f8f036696e08c0d2d45fb3bce4cf1b"
+        },
+        "42d34009": {
+          "id": "42d34009",
+          "nomor_demo": "Lamongan 02",
+          "petugas": "88c4870e",
+          "_hash": "642e13fc398993f71cc00eb33201dbf14e8d9879488f0e63c579aa20cfd44e2d"
+        },
+        "51b5fea1": {
+          "id": "51b5fea1",
+          "nomor_demo": "Tuban 02",
+          "petugas": "TRIANTO",
+          "_hash": "59fdbf337f316e32a8197fd3369fdf185b72280d1fd492103b3ae7fc9ac86122"
+        },
+        "2c68982b": {
+          "id": "2c68982b",
+          "nomor_demo": "Bojonegoro 02",
+          "petugas": "Moh Rizki Kurniawan",
+          "_hash": "5ce93fab6cb292304b44c7cea19f9937992a7af9d165762286e303289e8e2822"
+        },
+        "e6596733": {
+          "id": "e6596733",
+          "nomor_demo": "Bojonegoro 03",
+          "petugas": "Moh Rizki Kurniawan",
+          "_hash": "b6ab895af2d1f0a4b36dfbfe5fdf3022a8d4586572d3a137e8c78ee83e2410ba"
+        },
+        "8ee9bc94": {
+          "id": "8ee9bc94",
+          "nomor_demo": "Lumajang 03",
+          "petugas": "Suryadi",
+          "_hash": "4027aa2256aeaafef347e78b01f5a14dd4b3a3c3c8b408df76210d49ba8531d4"
+        },
+        "fdc959f8": {
+          "id": "fdc959f8",
+          "nomor_demo": "Tulungagung 01",
+          "petugas": "Zulfan Rifqi Fauzi",
+          "_hash": "4553a618b220fb0b98c2b119d25a334a8db7e11bf35580da32c9a7eb8da2d747"
+        },
+        "053c52f6": {
+          "id": "053c52f6",
+          "nomor_demo": "Tulungagung 02",
+          "petugas": "Haryono",
+          "_hash": "b108184fc9b20a65d3c2af4e3ac1820137f18bc0e362ad1cc2069e4c4253f3d8"
+        },
+        "8a08080e": {
+          "id": "8a08080e",
+          "nomor_demo": "Tulungagung 03",
+          "petugas": "Haryono",
+          "_hash": "145f51b33c858886b06e0b3f5487249696e0b909eaca92bcde52d2fa8542bb19"
+        },
+        "559961ec": {
+          "id": "559961ec",
+          "nomor_demo": "Jember 01",
+          "petugas": "Sigit Setiawan",
+          "_hash": "53dd36386bc11f98f9feec6c34e71a9025fd7bdaa4648e1b8a7914a40253ccc6"
+        },
+        "c16b2c68": {
+          "id": "c16b2c68",
+          "nomor_demo": "Pasuruan 01",
+          "petugas": "Dyan Eka Wahyu",
+          "_hash": "08b13042548fda8a03391c7e9dffb2f17b798a5d61c8d06b00e536ba9bcf1b61"
+        },
+        "4196b90d": {
+          "id": "4196b90d",
+          "nomor_demo": "Pasuruan 02",
+          "petugas": "Dyan Eka Wahyu",
+          "_hash": "c2ce98800e7edbaa1b75c007d8ad1613ab7daa9f019f7a1e42754b076e4212a0"
+        },
+        "eae0a205": {
+          "id": "eae0a205",
+          "nomor_demo": "Pasuruan 03",
+          "petugas": "Dyan Eka Wahyu",
+          "_hash": "706f3108fde25befcfa0f90f490c10b106634e2d817aa6a91dc6332262c7202a"
+        },
+        "697a94c1": {
+          "id": "697a94c1",
+          "nomor_demo": "Pasuruan 04",
+          "petugas": "Akhmad Amri",
+          "_hash": "d3ea4a6190491d46d97b7092624d5d32b4ba6aa9c392b18c4dee3915d84d9dc9"
+        },
+        "aa9f2fcf": {
+          "id": "aa9f2fcf",
+          "nomor_demo": "Jombang 01",
+          "petugas": "Anang Cahyono",
+          "_hash": "e6ee2c7a1449d8f0b1c39d6f1c588493140bdf695a2a3f255196a4ce233349f8"
+        },
+        "2ff54a44": {
+          "id": "2ff54a44",
+          "petugas": "8c9dab70",
+          "_hash": "ea16aab519bd22282fdf53d67da71e0c496b7f39878a4fbf7daae356fecc917b"
+        },
+        "750243f1": {
+          "id": "750243f1",
+          "nomor_demo": "Jombang 02",
+          "petugas": "Anang Cahyono",
+          "_hash": "bb5ed428b5d2eb4bec95d1c2fba8deb16aa3788564c49589be202496fd475d87"
+        },
+        "38c991f2": {
+          "id": "38c991f2",
+          "nomor_demo": "Situbondo01",
+          "petugas": "96de4e73",
+          "_hash": "5f102aeba7e6adaa8129914786d7246854ac42b5ae360c7a2953b1d0251baac1"
+        },
+        "a2738992": {
+          "id": "a2738992",
+          "petugas": "Desy_Fitria",
+          "_hash": "c20da454f08da781812417b850f880272f1e00de203c5867445fbaaf147803cd"
+        },
+        "9ca859c3": {
+          "id": "9ca859c3",
+          "nomor_demo": "Pasuruan 05",
+          "petugas": "Imam sutonik",
+          "_hash": "02a7f2c81e689f242d54ce2e3a35076c2bf086139857b31af1f9a43849824edf"
+        },
+        "4b2dc8e0": {
+          "id": "4b2dc8e0",
+          "nomor_demo": "Sumbawa 01",
+          "petugas": "Andika Sukma B",
+          "_hash": "5040f64d967767b0027cde58f1412bd8a3af3261800e435d079f102543fd81f1"
+        },
+        "9061e00c": {
+          "id": "9061e00c",
+          "nomor_demo": "Sumbawa 02",
+          "petugas": "Andika Sukma B",
+          "_hash": "2a73984c467f5ea046d2475acb4221d5fae19a58b07eea475b15daf6742df2d9"
+        },
+        "c2f2ca98": {
+          "id": "c2f2ca98",
+          "nomor_demo": "Sumbawa 03",
+          "petugas": "Andika Sukma B",
+          "_hash": "3f0cdebae14f14fc8a412a9830cf1ace1d54c95d3103239a570d6c16a49235f7"
+        },
+        "6804db69": {
+          "id": "6804db69",
+          "nomor_demo": "Sumbawa 04",
+          "petugas": "Andika Sukma B",
+          "_hash": "bf2a87760cf3d893950aaf13ef1ebc7613a63fa3236c728774621c6e1817bc10"
+        },
+        "11997c22": {
+          "id": "11997c22",
+          "nomor_demo": "Sumbawa 05",
+          "petugas": "Andika Sukma B",
+          "_hash": "9d6036d88d3fed1284710867ab1f9cb9efd77a53d95b7310066830ae120a3643"
+        },
+        "23d5f920": {
+          "id": "23d5f920",
+          "nomor_demo": "Lumajang 04",
+          "petugas": "Triwila",
+          "_hash": "c67dc56bf00160d81e2d3d2d956b3c59d6b33717f256d72fe036557891de3e51"
+        },
+        "db329024": {
+          "id": "db329024",
+          "nomor_demo": "Jember 02",
+          "petugas": "64c2a7b5",
+          "_hash": "b26e86fd7a796ddd0038eb78831374e16b1cf6f75c24cb3b0a3ff43462dc8451"
+        },
+        "9f54fd84": {
+          "id": "9f54fd84",
+          "nomor_demo": "Jember 03",
+          "petugas": "Ahmad muhtar",
+          "_hash": "772aa8aa2fd1626305d83e9939a625dac2688dc9bf7a0060be298274da08552c"
+        },
+        "32d09106": {
+          "id": "32d09106",
+          "nomor_demo": "Jombang 03",
+          "petugas": "Anang Cahyono",
+          "_hash": "f96eaa8f3d0a67159f61470d786ba8207ee68b41b55241abff0fca3ff8ac01f7"
+        },
+        "ae5391c9": {
+          "id": "ae5391c9",
+          "nomor_demo": "Jombang 04",
+          "petugas": "Anang Cahyono",
+          "_hash": "4fe48c641e5b88c58ab920452afde1ecc161de9adc53431423b35e5bc6e50459"
+        },
+        "a2d329eb": {
+          "id": "a2d329eb",
+          "nomor_demo": "Jombang 05",
+          "petugas": "Anang Cahyono",
+          "_hash": "f5e7c2f25dd73cdd5fdd7a683d95f18f58343db14bdf0d2c6afa51af0039425e"
+        },
+        "288fd4a3": {
+          "id": "288fd4a3",
+          "nomor_demo": "Sumbawa 06",
+          "petugas": "Lalu Zaenal Muttaqin",
+          "_hash": "823c89136c9a4803097724de9a4ff3c9ff8332a9593f9378f260c1827f3f13f5"
+        },
+        "24676d2f": {
+          "id": "24676d2f",
+          "nomor_demo": "Sumbawa 07",
+          "petugas": "Lalu Zaenal Muttaqin",
+          "_hash": "c80baa7289cf2a23bbec1664db53567550519906e73557470de6c51ff4400b6e"
+        },
+        "e31ccc41": {
+          "id": "e31ccc41",
+          "nomor_demo": "",
+          "petugas": "Desy_Fitria",
+          "_hash": "5e2e41a1fbef67f4715c99729d1f7b2408d265b189ef207f0ad0932279dc7caf"
+        }
+      }
     },
-    "e9a91d99": {
-     "id": "e9a91d99",
-     "nomor_demo": "Lamtim AA 01",
-     "petugas": "Afriza Adya",
-     "_hash": "973bc97ffb0747757dc9e6a5241026110f4d6bee684cbdda207364bfb394f6a8"
+    "Demo SUL": {
+      "file_id": "13FCZTPcuPSsZPdd2feFqVZKPUlA2dfbQhOLxSoG2HmM",
+      "rows": {
+        "726875f5": {
+          "id": "726875f5",
+          "nomor_demo": "Maros 01",
+          "petugas": "Nizam",
+          "_hash": "fcc8595b3a2aa2af1acb752701bbdff0d9bf1ebd3d32219adcd9ce0354ee6998"
+        },
+        "1666c0ae": {
+          "id": "1666c0ae",
+          "nomor_demo": "Maros02",
+          "petugas": "Nizam",
+          "_hash": "89eaacc276b19d467e3cf4febf547dd8adc19742cc46a7653812c87bb47a2dd9"
+        },
+        "bfcded4d": {
+          "id": "bfcded4d",
+          "nomor_demo": "Bantaeng 01",
+          "petugas": "Arjuna",
+          "_hash": "b123a311eb06bc4430b10c2db5281e6cc3d013b0b9e062d8d76be47cde022d85"
+        },
+        "686785ff": {
+          "id": "686785ff",
+          "nomor_demo": "Bantaeng 02",
+          "petugas": "Arjuna",
+          "_hash": "a85dcfff4543a9a5eb438f918382b8c4d0673ebdaa647943d39e3b8c72c6f341"
+        },
+        "2ad7cf11": {
+          "id": "2ad7cf11",
+          "nomor_demo": "Bone-01",
+          "petugas": "Yayang",
+          "_hash": "eb9719ad1729b633a12df81f2cc8a84cae46c4db72ba83b666c7280e67ee6ecd"
+        },
+        "7925a626": {
+          "id": "7925a626",
+          "nomor_demo": "01",
+          "petugas": "Wayan Adi",
+          "_hash": "8fc9ecc50b335b255ba3e670cd4ae04c780c4d4d5fe1eb10271de56b70843ee4"
+        },
+        "c77db060": {
+          "id": "c77db060",
+          "nomor_demo": null,
+          "petugas": "Yayang",
+          "_hash": "287c1b21d87e522a0a939d9463606b4671fccb38814ed5a26ef5519498340aaf"
+        },
+        "318a97a7": {
+          "id": "318a97a7",
+          "nomor_demo": null,
+          "petugas": "Yayang",
+          "_hash": "32528084b52a1a71818c834c01ecbc3661d980db6b06763f1337cfe7f844f5d9"
+        },
+        "39b2f8f1": {
+          "id": "39b2f8f1",
+          "nomor_demo": null,
+          "petugas": "Yayang",
+          "_hash": "8a2f6a19d5a0c04c421c383211508bb1bd36c5c77369c929da7d474fb2c7fbfa"
+        },
+        "4e55baff": {
+          "id": "4e55baff",
+          "nomor_demo": "02",
+          "petugas": "Wayan Adi",
+          "_hash": "401c69e8d3bff61fe43219acb59f1ca9bd6e61cf1e12a7f8f4a55936b6202dbc"
+        },
+        "52c20e0c": {
+          "id": "52c20e0c",
+          "nomor_demo": null,
+          "petugas": "Yayang",
+          "_hash": "3acfa3a8c676098c18744b987e60f5e91f08fd5a32f5bd6c27802eaaedff9ae2"
+        },
+        "4beff4bb": {
+          "id": "4beff4bb",
+          "nomor_demo": "Wajo 01",
+          "petugas": "Risman",
+          "_hash": "c8ae5cf3a09d76038a4e668f9f38a6f6f0e902dad6017c8626157aa154089d08"
+        },
+        "70e1996e": {
+          "id": "70e1996e",
+          "nomor_demo": "Wajo 02",
+          "petugas": "Risman",
+          "_hash": "0902fba92d3bff517ba847f2b8afbab81cbacfe07a5f69f5e1bffbe7a80e6631"
+        },
+        "3e5bb627": {
+          "id": "3e5bb627",
+          "nomor_demo": "Luwu Utara 01",
+          "petugas": "Irham",
+          "_hash": "34735f57796eb96a1f7049dca43bec683102183f79789c00b7a62a092affc4d2"
+        },
+        "e95c12ba": {
+          "id": "e95c12ba",
+          "nomor_demo": "Luwu Utara 02",
+          "petugas": "Irham",
+          "_hash": "2123223ef608716c1806ad719f3acfaadbbde2f96e0de1cfbdcb6474389f0828"
+        },
+        "7b24eea3": {
+          "id": "7b24eea3",
+          "nomor_demo": "Wajo 03",
+          "petugas": "Risman",
+          "_hash": "b5c3940ee37305eca078fc97383c053933e4977e4178810d712217727755fc3d"
+        },
+        "a3bc48b8": {
+          "id": "a3bc48b8",
+          "nomor_demo": "PEG22090606-LUWU UTARA-IRHAM-03",
+          "petugas": "Irham",
+          "_hash": "796c063f72a2817f746dc75baad334446e64887dfc3454d99b7f510c28b65f24"
+        },
+        "efccb8bb": {
+          "id": "efccb8bb",
+          "nomor_demo": "Takalar 1",
+          "petugas": "Resky",
+          "_hash": "72ff9bf4edc94c6b33f66b6b29db3d6fc5b2ba62d5b63893e6f561e0ab3f8e7e"
+        },
+        "dee8ae7d": {
+          "id": "dee8ae7d",
+          "nomor_demo": "Gowa 1",
+          "petugas": "Resky",
+          "_hash": "1d444e57403d1676f2416717a139a323c0bbc7bfa6fbdda4bcae57ec640bff4f"
+        },
+        "3eaa350e": {
+          "id": "3eaa350e",
+          "nomor_demo": "03",
+          "petugas": "Wayan Adi",
+          "_hash": "aec93a15821ecf3eaf3da2586e0548759e3f81dc31433bf9e627df31b297c0f6"
+        },
+        "d713dfdf": {
+          "id": "d713dfdf",
+          "nomor_demo": "Bantaeng 03",
+          "petugas": "Arjuna",
+          "_hash": "a2cc541d1c993d5464537d02183df875ab7aa90e0604434554205b7588c37d87"
+        },
+        "371a6221": {
+          "id": "371a6221",
+          "nomor_demo": "04",
+          "petugas": "Wayan Adi",
+          "_hash": "1dcc0a3648a90293dd57d47f561ad5148e6da51a2a9e828e925d20d0ccbb2d70"
+        },
+        "c822590b": {
+          "id": "c822590b",
+          "nomor_demo": "05",
+          "petugas": "Wayan Adi",
+          "_hash": "f112905e52bb6d08a253d03d9424b2dc1235379b2e71923cdd57524e733282a7"
+        },
+        "20e7e4c9": {
+          "id": "20e7e4c9",
+          "nomor_demo": "Bone Usa 01",
+          "petugas": "Yayang",
+          "_hash": "1e6b76485ddd54706b188decd77f1615f57a715021e9910b9d3df7c8969af519"
+        },
+        "da002762": {
+          "petugas": "Arjuna",
+          "nomor_demo": "04",
+          "id": "da002762",
+          "koordinat": "-5.512582, 119.894388",
+          "petani": "Mancu",
+          "hp_petani": "085299948319",
+          "timing": "10-15",
+          "tgl_tanam": "2026-11-29T00:00:00",
+          "tgl_aplikasi": "2026-12-08T00:00:00",
+          "fp_7_umum": "3",
+          "fp_7_khusus": "2",
+          "fp_7_performa": "3",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "3",
+          "cap_7_performa": "3",
+          "disukai_7": "Plot Capreno",
+          "alasan_7": "Gulma yang sulit di kendalikan, bisa di atasi dan tanaman Tdk toxic",
+          "foto_fp_14": "thumbnail?id=",
+          "foto_cap_14": "thumbnail?id=",
+          "foto_cap_21": "thumbnail?id=",
+          "tgl_estimasi_fgd": "2027-01-08T00:00:00",
+          "_hash": "4914a7a935ded295f1f3a47179ff4f4222eebf2a0fd7bdf7cda32849ddddb42d"
+        },
+        "8fee2384": {
+          "id": "8fee2384",
+          "nomor_demo": "Wajo 04",
+          "petugas": "Risman",
+          "_hash": "b17d12df2bd3d302fde8f40dc27d76c59c45c49ba9494367dc535247a2b52f82"
+        },
+        "2a27f5a5": {
+          "id": "2a27f5a5",
+          "nomor_demo": null,
+          "petugas": "Irham",
+          "_hash": "669b42eacc045ecd76acd8bfdf8ac360105b9d094ce6730a83fd3a763198a898"
+        }
+      }
     },
-    "b23bcbd0": {
-     "id": "b23bcbd0",
-     "nomor_demo": "Lamteng H 01",
-     "petugas": "Hendrik Putra Remaja",
-     "_hash": "8dbb5be7527984b79e8af814d8165ff9944c205489e6f089265f82c96067fbca"
-    },
-    "7f56a6c4": {
-     "id": "7f56a6c4",
-     "nomor_demo": "Lamteng H 02",
-     "petugas": "Hendrik Putra Remaja",
-     "_hash": "37aa3da11cf9f7e8106fa672efb96bb544cd0a935d0fdfbaab55d000d54f7f04"
-    },
-    "e6e73b63": {
-     "id": "e6e73b63",
-     "nomor_demo": "Pesawaran DA 01",
-     "petugas": "Dwi Aprianto",
-     "_hash": "46660cc62359250f8a2f5408b6a0bb63fa55f57f975fc0388cd7e9e70660853b"
-    },
-    "a8f024fc": {
-     "id": "a8f024fc",
-     "nomor_demo": "DA 01 Tj. Bintang (Trimulyo)",
-     "petugas": "Dwi Aprianto",
-     "_hash": "b7b80ab174c0e1f2ea9663b00efc0e5ace5a398d3162ab94ce73e666b652e411"
-    },
-    "fbfb747f": {
-     "id": "fbfb747f",
-     "nomor_demo": "DA 02 Tj. Bintang (Sinar Ogan)",
-     "petugas": "Dwi Aprianto",
-     "_hash": "e6bf8bf91f1e75156603599a5d05b358fc81f1efed0fac192f336e3c16a61c01"
-    },
-    "d11e04f7": {
-     "id": "d11e04f7",
-     "nomor_demo": "DA 03 Katibung (Bumi Rahayu)",
-     "petugas": "Dwi Aprianto",
-     "_hash": "6558fb826cb2c9bc343523a238a4e042f774233855be5f9fb9460acb112c5049"
-    },
-    "8aad14c0": {
-     "id": "8aad14c0",
-     "nomor_demo": "DA 03 Negeri Katon (Sidomulyo)",
-     "petugas": "Dwi Aprianto",
-     "_hash": "f12549982433f6cc581104bf9cdc498e6693460e927b1c481cfc7673d77c7160"
-    },
-    "14fd8215": {
-     "id": "14fd8215",
-     "nomor_demo": "DA 05 Trirahayu",
-     "petugas": "Dwi Aprianto",
-     "_hash": "3d04ea2560938f3182ab4fe63cff9f733b36fabb1dfa4d0cbb94a3eac4439165"
-    },
-    "4e03451c": {
-     "id": "4e03451c",
-     "nomor_demo": "01",
-     "petugas": "Lutfi Fauzi",
-     "_hash": "ae9812a9bdddcc98497d62efcbee1c677dbaeb0c62b38622c2de7ec30d2bd3f7"
-    },
-    "398dcf8d": {
-     "id": "398dcf8d",
-     "nomor_demo": "DA 06 Jati Agung",
-     "petugas": "Dwi Aprianto",
-     "_hash": "75e5b09f7f5c17a6d00ffb9bf24a282a52df18116265e853ae58a6fddd7f6647"
-    },
-    "6728f052": {
-     "id": "6728f052",
-     "nomor_demo": "DA 07 Jati Agung (Gedung Agung)",
-     "petugas": "Dwi Aprianto",
-     "_hash": "6b45e9a934134603b44ae544d405ae004228de5179b0b54c86e7b52c2a7fcb2e"
-    },
-    "fa391278": {
-     "id": "fa391278",
-     "nomor_demo": "LamSel- SS- AS- 01",
-     "petugas": "Anto Suwanto",
-     "_hash": "0ff43c265893a4edfb4182f20998973359c5890d3db2c74e39ba83f51af8d3f3"
-    },
-    "d747612f": {
-     "id": "d747612f",
-     "nomor_demo": "02",
-     "petugas": "Lutfi Fauzi",
-     "_hash": "00cdcb061d2293083c23fffaac23d4f88072ed8bc9058ba6eb34946fadf89f1b"
-    },
-    "3f3d97e3": {
-     "id": "3f3d97e3",
-     "nomor_demo": "HENDRIK - 01",
-     "petugas": "Hendrik Putra Remaja",
-     "_hash": "f8eed7ea59c60c3b3dc4fb75281471b78454597aecf8ff07cbdaaafcb05f7042"
-    },
-    "a0fb6f58": {
-     "id": "a0fb6f58",
-     "nomor_demo": "Hendrik, 02",
-     "petugas": "Hendrik Putra Remaja",
-     "_hash": "47ed44dd49b0217266a892c5c5184cd49735260dd0dc6ce5205322aef3395ac2"
-    },
-    "5468fe88": {
-     "id": "5468fe88",
-     "nomor_demo": "02",
-     "petugas": "Afriza Adya",
-     "_hash": "7eaba210074b1fa55d94fc1840cd5210727114caed8837c50ec184f96db04b7d"
-    },
-    "da0a6347": {
-     "id": "da0a6347",
-     "nomor_demo": "",
-     "petugas": "",
-     "_hash": "edf0322000c5f485f6bfcb057bf4c034a914257ea61d78280b672328ba8c2b40"
-    },
-    "0ccc5707": {
-     "id": "0ccc5707",
-     "_hash": "ae0d4f4f6e574bf8d16f74190e1191347c7130622e5b29d84af7a94653e0c17b"
-    },
-    "b33db7b7": {
-     "petugas": "Hendrik Putra Remaja",
-     "nomor_demo": "03",
-     "id": "b33db7b7",
-     "lokasi": "Tugu payung",
-     "koordinat": "-4.772804, 105.598815",
-     "petani": "Sugeng",
-     "hp_petani": "085835672479",
-     "herbisida_fp": "Alamor",
-     "varietas": "Dk 79C",
-     "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
-     "pola_tanam": "Jagung - Jagung",
-     "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian , Cynodon dactylon / grinting , Rottboellia exaltata / branjangan , Euphorbia heterophylla",
-     "timing": "10-15",
-     "tgl_tanam": "2026-11-23T00:00:00",
-     "tgl_aplikasi": "2026-12-08T00:00:00",
-     "foto_fp_21": "uc?export=view&id=",
-     "foto_cap_21": "uc?export=view&id=",
-     "foto_cap_0": "Foto pada saat aplikasi",
-     "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-     "_hash": "e1a9e93106977cb364d75e2c283e1554b91592e2f3965c3a34e775d4acd562a0"
-    },
-    "1ab2e536": {
-     "id": "1ab2e536",
-     "nomor_demo": "03",
-     "petugas": "Afriza Adya",
-     "_hash": "029cab4f2935aba6d5d3705e6d7cb92bd315811d9816f6aa1ad322bf04fc5679"
+    "Demo Sul 2": {
+      "file_id": "1kNqo2Nikrhxx7wFO7QcDnpc2DNGgWEhBUr2PHxwZpXY",
+      "rows": {
+        "efccb8bb": {
+          "id": "efccb8bb",
+          "nomor_demo": "Takalar 1",
+          "petugas": "Resky",
+          "_hash": "0ca193bd1b8f4ec02708b029ad4f681b6207a20b2bd37745c541f3fab62f0e44"
+        },
+        "dee8ae7d": {
+          "id": "dee8ae7d",
+          "nomor_demo": "Gowa 1",
+          "petugas": "Resky",
+          "_hash": "50b0c1e1ab389a0501f81c01891f67f085d79930f2b91079b2a2364da7200f41"
+        }
+      }
     }
-   }
   },
-  "Demo SS1": {
-   "file_id": "10LvebAU0WOKW6waN9wTY76G3L0-oFHVHRdbTRY7nt7I",
-   "rows": {
-    "d6a3aed9": {
-     "id": "d6a3aed9",
-     "nomor_demo": "Banyuasin R 06",
-     "petugas": "Ristono",
-     "_hash": "013fd9ede44a4a6a1f91da17451f06e4a250a19e31d80c4bbb9becb7f0cad204"
+  "fgd": {
+    "Demo SS": {
+      "file_id": "1r-zQjPc_zq8gK0rKVzeFcnZIcGDYuRA3TjtXcyjGH6g",
+      "rows": {}
     },
-    "d96134e2": {
-     "id": "d96134e2",
-     "nomor_demo": "Banyuasin A 05",
-     "petugas": "Ari",
-     "_hash": "d02e13274fdf283bebba03f86da6cdd5887e662939a756ff71416ac4e4183285"
+    "Demo SS1": {
+      "file_id": "10LvebAU0WOKW6waN9wTY76G3L0-oFHVHRdbTRY7nt7I",
+      "rows": {
+        "51b40267": {
+          "id": "51b40267",
+          "petugas": "Ristono",
+          "user_email": "ristonopalembang@gmail.com",
+          "_hash": "5c5a9419ee79536585851f4f756951739110df29737c2f31c413dd7b31922fc9"
+        },
+        "63428c7e": {
+          "id": "63428c7e",
+          "petugas": "Cahyo",
+          "user_email": "sahatsimanjuntak9044@gmail.com",
+          "_hash": "f0b1f7227c20edb0f897a606befbfb4e84a7358be7c716d03d3edb833383898f"
+        },
+        "92618a45": {
+          "id": "92618a45",
+          "petugas": "Didik Setiawan",
+          "user_email": "didiksolidarity97@gmail.com",
+          "_hash": "b06d81c83b483aabfd23180de061023b91bb03540b3b6c5ac51f833a94eec0d9"
+        }
+      }
     },
-    "136adabb": {
-     "id": "136adabb",
-     "nomor_demo": "Banyuasin A 04",
-     "petugas": "Ari",
-     "_hash": "51241957360028e9acb23f87a2f7eb958b29be35eb0b15e3be0e5ede11d5938c"
+    "Demo SS2": {
+      "file_id": "1sJGHBPkl02KQR9TnIwAHyoKbHLSyuGN6Dy1tWgSeYBQ",
+      "rows": {
+        "51b40267": {
+          "id": "51b40267",
+          "petugas": "Ristono",
+          "user_email": "ristonopalembang@gmail.com",
+          "_hash": "2c777a9ca5ccdd96ec3a1822160d8b4e1f7d054277d4a7be9a85c2cb4847c54f"
+        },
+        "63428c7e": {
+          "id": "63428c7e",
+          "petugas": "Cahyo",
+          "user_email": "sahatsimanjuntak9044@gmail.com",
+          "_hash": "a7fa55fac8d20da97ab8d09e89d386523f2cbc4ffe5c204a41a11c19a507df3c"
+        },
+        "92618a45": {
+          "id": "92618a45",
+          "petugas": "Didik Setiawan",
+          "user_email": "didiksolidarity97@gmail.com",
+          "_hash": "4b9cb25eb7ac58fac2e3c1eea08c4553603b539ae0fcb9c9e9ba74a18b70add0"
+        }
+      }
     },
-    "380f86b9": {
-     "id": "380f86b9",
-     "nomor_demo": "OKUS R 01",
-     "petugas": "Roni",
-     "_hash": "c5c2d99b3eb0a7db28f89da8cc48cf6069cd0bbc0fb4ec8aa6d295c6ec34d578"
+    "Demo EJ": {
+      "file_id": "1oI4O-T3OHCrnIdLQAK_JjQAMpYc-4xf5m3OPN1XrDK0",
+      "rows": {
+        "eece2655": {
+          "id": "eece2655",
+          "petugas": "",
+          "user_email": "mahamerucreative101@gmail.com",
+          "_hash": "cacf6bd57acafa508ef5745534f9fee0bde25814684b909c54debbc76ae5ff52"
+        }
+      }
     },
-    "7237b806": {
-     "id": "7237b806",
-     "nomor_demo": "OKUS R 02",
-     "petugas": "Roni",
-     "_hash": "aa12f12a34f93df1c6f643b71cfd58479d04a7a58c8789c4d26c3cdf2f65fed5"
+    "Demo SUL": {
+      "file_id": "13FCZTPcuPSsZPdd2feFqVZKPUlA2dfbQhOLxSoG2HmM",
+      "rows": {}
     },
-    "f731b0c1": {
-     "id": "f731b0c1",
-     "nomor_demo": "Banyuasin C 02",
-     "petugas": "Cahyo",
-     "_hash": "2a2ecd3830672c1329f1e94bb4bead6a501ecb95df7f80da69f336b43a9f010a"
-    },
-    "e0a126f3": {
-     "id": "e0a126f3",
-     "nomor_demo": "Banyuasin D 01",
-     "petugas": "Didik Setiawan",
-     "_hash": "e02733a81cd8cf6a52949fb7c2e47597ab52e08d229907f918bc47e2a973a1b2"
-    },
-    "e8cb974f": {
-     "id": "e8cb974f",
-     "nomor_demo": "OKUT R 03",
-     "petugas": "Roni",
-     "_hash": "7de6513050cc823256eeb1cf7a846605bd87e66441b561cbe5637eb47210b58d"
-    },
-    "9fab34d2": {
-     "id": "9fab34d2",
-     "nomor_demo": "Banyuasin C 03",
-     "petugas": "Cahyo",
-     "_hash": "dafb53a85d399ac5063235cb5b8fc99ab2c86f670611f95c157c06dc707c97ff"
-    },
-    "eb07109e": {
-     "id": "eb07109e",
-     "nomor_demo": "Banyuasin A 07",
-     "petugas": "Ari",
-     "_hash": "ddb850d67cdc1c7479ec5925f95c217d8e2b24e73e62d313edcd80cdadc6bd71"
-    },
-    "89d81f73": {
-     "id": "89d81f73",
-     "nomor_demo": "Banyuasin A 09",
-     "petugas": "Ari",
-     "_hash": "227aae40a3e04592cde9796090a0052530401cb53f3c75675905a3d523b50ece"
-    },
-    "nomor:Lamsel DA 01": {
-     "nomor_demo": "Lamsel DA 01",
-     "petugas": "Dwi Aprianto",
-     "_hash": "63be7170b641cacf9e01a3d493f3c29f912b3a30b7e82cc188dfce607b2a2414"
-    },
-    "25bb3548": {
-     "id": "25bb3548",
-     "nomor_demo": "Lamsel DA 02",
-     "petugas": "Dwi Aprianto",
-     "_hash": "6c2a772f282d08e64c952460a22a027b1ed2fd49a663b631aabfbe0316e02718"
-    },
-    "547239cf": {
-     "id": "547239cf",
-     "nomor_demo": "Lamsel AS 02",
-     "petugas": "Anto Suwanto",
-     "_hash": "ae8d35825c8964d6445f4c7c00f3761dd90c83fe4460d51e1669526eb78790e3"
-    },
-    "65e3c88c": {
-     "id": "65e3c88c",
-     "nomor_demo": "Lamsel AS 03",
-     "petugas": "Anto Suwanto",
-     "_hash": "da19d1e4039e8b0ee02ec1c12c98e46d6c05318665108971efd80ca63ca2d0a5"
-    },
-    "e9a91d99": {
-     "id": "e9a91d99",
-     "nomor_demo": "Lamtim AA 01",
-     "petugas": "Afriza Adya",
-     "_hash": "0f7be97d8e1b6839d0a458976fd4bd143c2a3d7b34d68f60f620eb7ff1f84329"
-    },
-    "b23bcbd0": {
-     "id": "b23bcbd0",
-     "nomor_demo": "Lamteng H 01",
-     "petugas": "Hendrik Putra Remaja",
-     "_hash": "e566a2ec9c9e39902ce9c8aa4fea9ec3c4e1e144f67eae58e39786fda7372833"
-    },
-    "7f56a6c4": {
-     "id": "7f56a6c4",
-     "nomor_demo": "Lamteng H 02",
-     "petugas": "Hendrik Putra Remaja",
-     "_hash": "07770dce6786939a8c843ecc8a0bf45324726c44f708742979a4ef8c19c24d08"
-    },
-    "e6e73b63": {
-     "id": "e6e73b63",
-     "nomor_demo": "Pesawaran DA 01",
-     "petugas": "Dwi Aprianto",
-     "_hash": "8b187cee67bc2d3967ee1cc3bce5994690137dc339c86f75174dbeb047f9005d"
-    },
-    "ce09ee0f": {
-     "id": "ce09ee0f",
-     "nomor_demo": "Lamput K 01",
-     "petugas": "Ir. Agung",
-     "_hash": "24f9f2c9747929ad92ba4f7f3d9fd8f48c2932cc9ad7b63f8ebc89b64830a469"
-    },
-    "e7797d6d": {
-     "id": "e7797d6d",
-     "nomor_demo": "OKI W 01",
-     "petugas": "Warma saefudin",
-     "_hash": "294146fd86fcc154260dd67b5fa7169062fac3e66d460c2bb29045d6765a4676"
-    },
-    "55a111d6": {
-     "id": "55a111d6",
-     "nomor_demo": "OKUS R 04",
-     "petugas": "Roni",
-     "_hash": "df2f927568d64ed179542772f9bec70eb18459852a53699bd999868d3bb00b62"
+    "Demo Sul 2": {
+      "file_id": "1kNqo2Nikrhxx7wFO7QcDnpc2DNGgWEhBUr2PHxwZpXY",
+      "rows": {
+        "37249366": {
+          "id": "37249366",
+          "petugas": "admin",
+          "user_email": "demoherbisida@gmail.com",
+          "_hash": "87c8f86a38a3cf52a5c342ea83ec9735a9d91e7bc3c733124f03a8772a98a9b5"
+        }
+      }
     }
-   }
-  },
-  "Demo SS2": {
-   "file_id": "1sJGHBPkl02KQR9TnIwAHyoKbHLSyuGN6Dy1tWgSeYBQ",
-   "rows": {
-    "ce09ee0f": {
-     "id": "ce09ee0f",
-     "nomor_demo": "Lamput K 01",
-     "petugas": "Ir. Agung",
-     "_hash": "24f9f2c9747929ad92ba4f7f3d9fd8f48c2932cc9ad7b63f8ebc89b64830a469"
-    },
-    "e7797d6d": {
-     "id": "e7797d6d",
-     "nomor_demo": "OKI W 01",
-     "petugas": "Warma saefudin",
-     "_hash": "294146fd86fcc154260dd67b5fa7169062fac3e66d460c2bb29045d6765a4676"
-    },
-    "bfce7aa3": {
-     "id": "bfce7aa3",
-     "nomor_demo": "Lamteng D 01",
-     "petugas": "Della",
-     "_hash": "90156c998de6223f5a1be77e671e8d610fc2b87cab908949b2629d1b33e67d0f"
-    },
-    "bed83bf1": {
-     "id": "bed83bf1",
-     "nomor_demo": "Lamteng D 02",
-     "petugas": "Della",
-     "_hash": "5b48b8c4b23034323144653b36a0c7fc1dd2f507c8ef4c6a3d6ccac674a28177"
-    },
-    "8a5d99b4": {
-     "id": "8a5d99b4",
-     "nomor_demo": "OKU R 01",
-     "petugas": "Rio Junaidi",
-     "_hash": "6ef8f66e15a3be3a203c484c18c2bf252835263845cf13f17fcc025810aa1daf"
-    },
-    "8fefb8e9": {
-     "id": "8fefb8e9",
-     "nomor_demo": "OKU R 02",
-     "petugas": "Rio Junaidi",
-     "_hash": "4312edafc8a2579e96abd1cba460c8e35f13d60644321093423f84a82b91c2c1"
-    },
-    "abeda7ab": {
-     "id": "abeda7ab",
-     "nomor_demo": "OKU R 03",
-     "petugas": "Rio Junaidi",
-     "_hash": "706fa8dd74b282f9a1e91b8ae48989b9c1ba1346c3b8a8cabade0e02b85d3a35"
-    },
-    "059b2311": {
-     "id": "059b2311",
-     "nomor_demo": "Lamteng D 03",
-     "petugas": "Della",
-     "_hash": "5e6a7156aa24d0e28fd3713d8410bd1695a6db23c7436bc5c74f90d904e25f1c"
-    },
-    "44cd0394": {
-     "id": "44cd0394",
-     "nomor_demo": "02",
-     "petugas": "Ir. Agung",
-     "_hash": "cb64c07dd242dd201d97da8659d4cec9bb9ba768fcc69943c71147f582e9c5b0"
-    },
-    "19dd4a4b": {
-     "id": "19dd4a4b",
-     "nomor_demo": "04",
-     "petugas": "Della",
-     "_hash": "9e9de9786e1f9ae53549d660dfb2b7a73ce8d3ba07d8889b7198c2fc644554e4"
-    },
-    "8b3b0d93": {
-     "id": "8b3b0d93",
-     "nomor_demo": "05",
-     "petugas": "Della",
-     "_hash": "b0876658877c6034b99f10dc395f58f493cefa5487c43a9bae96389478fe7a2e"
-    }
-   }
-  },
-  "Demo EJ": {
-   "file_id": "1oI4O-T3OHCrnIdLQAK_JjQAMpYc-4xf5m3OPN1XrDK0",
-   "rows": {
-    "20c2d658": {
-     "id": "20c2d658",
-     "nomor_demo": "Tuban 01",
-     "petugas": "TRIANTO",
-     "_hash": "29b7602ee5b3b6afa81e3aae35bfdd28e3a4ffbd93b94dc03f79cfe057fc1cbb"
-    },
-    "53cb1979": {
-     "id": "53cb1979",
-     "nomor_demo": "Lombok 01",
-     "petugas": "Junaedi",
-     "_hash": "5a1fce6f7b65b30fdb2b25545c8887b0e4fdb049961ec9232c60b0fcd9511c70"
-    },
-    "17544949": {
-     "id": "17544949",
-     "nomor_demo": "Lombok 02",
-     "petugas": "Junaedi",
-     "_hash": "e2b1166df4c3098562bb1340de21e7d8a75468fb7d9688a6751d0aa38c4e982c"
-    },
-    "e673868a": {
-     "id": "e673868a",
-     "nomor_demo": "Lamongan 01",
-     "petugas": "88c4870e",
-     "_hash": "22fbea96f89138127a300875b40ed25eb1b4717ec27ee293288155eb993be586"
-    },
-    "15f380ab": {
-     "id": "15f380ab",
-     "nomor_demo": "Blitar 01",
-     "petugas": "EGA Wisnu",
-     "_hash": "78ede430c7a07bc6a92b6007014e419fe6bff8f335fa4a3e8245687b98ccafbb"
-    },
-    "70e838b0": {
-     "id": "70e838b0",
-     "nomor_demo": "Tuban 02",
-     "petugas": "TRIANTO",
-     "_hash": "15093412633168282bac04398dd6eb9e52104076115033d98926b386e5745c1e"
-    },
-    "9cc10d48": {
-     "id": "9cc10d48",
-     "nomor_demo": "Bojonegoro 01",
-     "petugas": "Moh Rizki Kurniawan",
-     "_hash": "2ce3c05dad8b5067aaa8e4c8044989bc9969cba9b42811678367b0b2e5c21111"
-    },
-    "aedab0e4": {
-     "id": "aedab0e4",
-     "nomor_demo": "Jombang 01",
-     "petugas": "Helmy Octavian",
-     "_hash": "2644da5cce3c4c9b91e0af17d4152a8ac82d4ec4a062a172cb55f5788ae327d7"
-    },
-    "6cd6ac41": {
-     "id": "6cd6ac41",
-     "nomor_demo": "Labangka 01",
-     "petugas": "Andika Sukma B",
-     "_hash": "eceaff7ed4bf2d83add735bdece7a962ca2e813123d30391da84d0be0efc659f"
-    },
-    "1745bb7a": {
-     "id": "1745bb7a",
-     "nomor_demo": "Labangka 02",
-     "_hash": "ecb9172c05922420ee539981593632f30c36d6356dd9e8b417bcb47ba4550058"
-    },
-    "738d8f54": {
-     "id": "738d8f54",
-     "nomor_demo": "Banyuwangi 02",
-     "petugas": "Ikhwanudin",
-     "_hash": "1a47cdb11837598c2b0be8497570814a6a49a9f7ed170f7682fee993d09dafe9"
-    },
-    "b3a2f865": {
-     "id": "b3a2f865",
-     "nomor_demo": "Banyuwangi 01",
-     "petugas": "Siswanto",
-     "_hash": "4e4e1bb8636426ecd114246f09caf84f619e4925a52723df6e04b49c78fea189"
-    },
-    "989569b2": {
-     "id": "989569b2",
-     "nomor_demo": "Dompu 01",
-     "petugas": "a6cde6a0",
-     "_hash": "8bdc7f8519d7b5aa2514b1d969c6c2c8749c978d657caff523dee38620d924ac"
-    },
-    "1ac9551b": {
-     "id": "1ac9551b",
-     "nomor_demo": "Pasuruan 01",
-     "petugas": "Akhmad Amri",
-     "_hash": "03784c414492dec143b9fc6495de8b559be7b9033c8c1bff8518fb4e447b1d0c"
-    },
-    "034fc536": {
-     "id": "034fc536",
-     "nomor_demo": "Blitar 02",
-     "petugas": "EGA Wisnu",
-     "_hash": "e793a5f376c80d0ee4a197ea366c3772d3b528b693d9c5e74fca648e44bc5edb"
-    },
-    "16315766": {
-     "id": "16315766",
-     "nomor_demo": "Lumajang 01",
-     "petugas": "Suryadi",
-     "_hash": "9b9aa1a7920a98e1a30f5285b01a8f2159f8f036696e08c0d2d45fb3bce4cf1b"
-    },
-    "42d34009": {
-     "id": "42d34009",
-     "nomor_demo": "Lamongan 02",
-     "petugas": "88c4870e",
-     "_hash": "642e13fc398993f71cc00eb33201dbf14e8d9879488f0e63c579aa20cfd44e2d"
-    },
-    "51b5fea1": {
-     "id": "51b5fea1",
-     "nomor_demo": "Tuban 02",
-     "petugas": "TRIANTO",
-     "_hash": "59fdbf337f316e32a8197fd3369fdf185b72280d1fd492103b3ae7fc9ac86122"
-    },
-    "2c68982b": {
-     "id": "2c68982b",
-     "nomor_demo": "Bojonegoro 02",
-     "petugas": "Moh Rizki Kurniawan",
-     "_hash": "5ce93fab6cb292304b44c7cea19f9937992a7af9d165762286e303289e8e2822"
-    },
-    "e6596733": {
-     "id": "e6596733",
-     "nomor_demo": "Bojonegoro 03",
-     "petugas": "Moh Rizki Kurniawan",
-     "_hash": "b6ab895af2d1f0a4b36dfbfe5fdf3022a8d4586572d3a137e8c78ee83e2410ba"
-    },
-    "8ee9bc94": {
-     "id": "8ee9bc94",
-     "nomor_demo": "Lumajang 03",
-     "petugas": "Suryadi",
-     "_hash": "4027aa2256aeaafef347e78b01f5a14dd4b3a3c3c8b408df76210d49ba8531d4"
-    },
-    "fdc959f8": {
-     "id": "fdc959f8",
-     "nomor_demo": "Tulungagung 01",
-     "petugas": "Zulfan Rifqi Fauzi",
-     "_hash": "4553a618b220fb0b98c2b119d25a334a8db7e11bf35580da32c9a7eb8da2d747"
-    },
-    "053c52f6": {
-     "id": "053c52f6",
-     "nomor_demo": "Tulungagung 02",
-     "petugas": "Haryono",
-     "_hash": "b108184fc9b20a65d3c2af4e3ac1820137f18bc0e362ad1cc2069e4c4253f3d8"
-    },
-    "8a08080e": {
-     "id": "8a08080e",
-     "nomor_demo": "Tulungagung 03",
-     "petugas": "Haryono",
-     "_hash": "145f51b33c858886b06e0b3f5487249696e0b909eaca92bcde52d2fa8542bb19"
-    },
-    "559961ec": {
-     "id": "559961ec",
-     "nomor_demo": "Jember 01",
-     "petugas": "Sigit Setiawan",
-     "_hash": "53dd36386bc11f98f9feec6c34e71a9025fd7bdaa4648e1b8a7914a40253ccc6"
-    },
-    "c16b2c68": {
-     "id": "c16b2c68",
-     "nomor_demo": "Pasuruan 01",
-     "petugas": "Dyan Eka Wahyu",
-     "_hash": "08b13042548fda8a03391c7e9dffb2f17b798a5d61c8d06b00e536ba9bcf1b61"
-    },
-    "4196b90d": {
-     "id": "4196b90d",
-     "nomor_demo": "Pasuruan 02",
-     "petugas": "Dyan Eka Wahyu",
-     "_hash": "c2ce98800e7edbaa1b75c007d8ad1613ab7daa9f019f7a1e42754b076e4212a0"
-    },
-    "eae0a205": {
-     "id": "eae0a205",
-     "nomor_demo": "Pasuruan 03",
-     "petugas": "Dyan Eka Wahyu",
-     "_hash": "706f3108fde25befcfa0f90f490c10b106634e2d817aa6a91dc6332262c7202a"
-    },
-    "697a94c1": {
-     "id": "697a94c1",
-     "nomor_demo": "Pasuruan 04",
-     "petugas": "Akhmad Amri",
-     "_hash": "d3ea4a6190491d46d97b7092624d5d32b4ba6aa9c392b18c4dee3915d84d9dc9"
-    },
-    "aa9f2fcf": {
-     "id": "aa9f2fcf",
-     "nomor_demo": "Jombang 01",
-     "petugas": "Anang Cahyono",
-     "_hash": "e6ee2c7a1449d8f0b1c39d6f1c588493140bdf695a2a3f255196a4ce233349f8"
-    },
-    "2ff54a44": {
-     "id": "2ff54a44",
-     "petugas": "8c9dab70",
-     "_hash": "ea16aab519bd22282fdf53d67da71e0c496b7f39878a4fbf7daae356fecc917b"
-    },
-    "750243f1": {
-     "id": "750243f1",
-     "nomor_demo": "Jombang 02",
-     "petugas": "Anang Cahyono",
-     "_hash": "bb5ed428b5d2eb4bec95d1c2fba8deb16aa3788564c49589be202496fd475d87"
-    },
-    "38c991f2": {
-     "id": "38c991f2",
-     "nomor_demo": "Situbondo01",
-     "petugas": "96de4e73",
-     "_hash": "5f102aeba7e6adaa8129914786d7246854ac42b5ae360c7a2953b1d0251baac1"
-    },
-    "a2738992": {
-     "id": "a2738992",
-     "petugas": "Desy_Fitria",
-     "_hash": "c20da454f08da781812417b850f880272f1e00de203c5867445fbaaf147803cd"
-    },
-    "9ca859c3": {
-     "id": "9ca859c3",
-     "nomor_demo": "Pasuruan 05",
-     "petugas": "Imam sutonik",
-     "_hash": "02a7f2c81e689f242d54ce2e3a35076c2bf086139857b31af1f9a43849824edf"
-    },
-    "4b2dc8e0": {
-     "id": "4b2dc8e0",
-     "nomor_demo": "Sumbawa 01",
-     "petugas": "Andika Sukma B",
-     "_hash": "5040f64d967767b0027cde58f1412bd8a3af3261800e435d079f102543fd81f1"
-    },
-    "9061e00c": {
-     "id": "9061e00c",
-     "nomor_demo": "Sumbawa 02",
-     "petugas": "Andika Sukma B",
-     "_hash": "2a73984c467f5ea046d2475acb4221d5fae19a58b07eea475b15daf6742df2d9"
-    },
-    "c2f2ca98": {
-     "id": "c2f2ca98",
-     "nomor_demo": "Sumbawa 03",
-     "petugas": "Andika Sukma B",
-     "_hash": "3f0cdebae14f14fc8a412a9830cf1ace1d54c95d3103239a570d6c16a49235f7"
-    },
-    "6804db69": {
-     "id": "6804db69",
-     "nomor_demo": "Sumbawa 04",
-     "petugas": "Andika Sukma B",
-     "_hash": "bf2a87760cf3d893950aaf13ef1ebc7613a63fa3236c728774621c6e1817bc10"
-    },
-    "11997c22": {
-     "id": "11997c22",
-     "nomor_demo": "Sumbawa 05",
-     "petugas": "Andika Sukma B",
-     "_hash": "9d6036d88d3fed1284710867ab1f9cb9efd77a53d95b7310066830ae120a3643"
-    },
-    "23d5f920": {
-     "id": "23d5f920",
-     "nomor_demo": "Lumajang 04",
-     "petugas": "Triwila",
-     "_hash": "c67dc56bf00160d81e2d3d2d956b3c59d6b33717f256d72fe036557891de3e51"
-    },
-    "db329024": {
-     "id": "db329024",
-     "nomor_demo": "Jember 02",
-     "petugas": "64c2a7b5",
-     "_hash": "b26e86fd7a796ddd0038eb78831374e16b1cf6f75c24cb3b0a3ff43462dc8451"
-    },
-    "9f54fd84": {
-     "id": "9f54fd84",
-     "nomor_demo": "Jember 03",
-     "petugas": "Ahmad muhtar",
-     "_hash": "772aa8aa2fd1626305d83e9939a625dac2688dc9bf7a0060be298274da08552c"
-    },
-    "32d09106": {
-     "id": "32d09106",
-     "nomor_demo": "Jombang 03",
-     "petugas": "Anang Cahyono",
-     "_hash": "f96eaa8f3d0a67159f61470d786ba8207ee68b41b55241abff0fca3ff8ac01f7"
-    },
-    "ae5391c9": {
-     "id": "ae5391c9",
-     "nomor_demo": "Jombang 04",
-     "petugas": "Anang Cahyono",
-     "_hash": "4fe48c641e5b88c58ab920452afde1ecc161de9adc53431423b35e5bc6e50459"
-    },
-    "a2d329eb": {
-     "id": "a2d329eb",
-     "nomor_demo": "Jombang 05",
-     "petugas": "Anang Cahyono",
-     "_hash": "f5e7c2f25dd73cdd5fdd7a683d95f18f58343db14bdf0d2c6afa51af0039425e"
-    },
-    "288fd4a3": {
-     "id": "288fd4a3",
-     "nomor_demo": "Sumbawa 06",
-     "petugas": "Lalu Zaenal Muttaqin",
-     "_hash": "823c89136c9a4803097724de9a4ff3c9ff8332a9593f9378f260c1827f3f13f5"
-    },
-    "24676d2f": {
-     "id": "24676d2f",
-     "nomor_demo": "Sumbawa 07",
-     "petugas": "Lalu Zaenal Muttaqin",
-     "_hash": "c80baa7289cf2a23bbec1664db53567550519906e73557470de6c51ff4400b6e"
-    },
-    "e31ccc41": {
-     "id": "e31ccc41",
-     "nomor_demo": "",
-     "petugas": "Desy_Fitria",
-     "_hash": "5e2e41a1fbef67f4715c99729d1f7b2408d265b189ef207f0ad0932279dc7caf"
-    }
-   }
-  },
-  "Demo SUL": {
-   "file_id": "13FCZTPcuPSsZPdd2feFqVZKPUlA2dfbQhOLxSoG2HmM",
-   "rows": {
-    "726875f5": {
-     "id": "726875f5",
-     "nomor_demo": "Maros 01",
-     "petugas": "Nizam",
-     "_hash": "fcc8595b3a2aa2af1acb752701bbdff0d9bf1ebd3d32219adcd9ce0354ee6998"
-    },
-    "1666c0ae": {
-     "id": "1666c0ae",
-     "nomor_demo": "Maros02",
-     "petugas": "Nizam",
-     "_hash": "89eaacc276b19d467e3cf4febf547dd8adc19742cc46a7653812c87bb47a2dd9"
-    },
-    "bfcded4d": {
-     "id": "bfcded4d",
-     "nomor_demo": "Bantaeng 01",
-     "petugas": "Arjuna",
-     "_hash": "b123a311eb06bc4430b10c2db5281e6cc3d013b0b9e062d8d76be47cde022d85"
-    },
-    "686785ff": {
-     "id": "686785ff",
-     "nomor_demo": "Bantaeng 02",
-     "petugas": "Arjuna",
-     "_hash": "a85dcfff4543a9a5eb438f918382b8c4d0673ebdaa647943d39e3b8c72c6f341"
-    },
-    "2ad7cf11": {
-     "id": "2ad7cf11",
-     "nomor_demo": "Bone-01",
-     "petugas": "Yayang",
-     "_hash": "eb9719ad1729b633a12df81f2cc8a84cae46c4db72ba83b666c7280e67ee6ecd"
-    },
-    "7925a626": {
-     "id": "7925a626",
-     "nomor_demo": "01",
-     "petugas": "Wayan Adi",
-     "_hash": "8fc9ecc50b335b255ba3e670cd4ae04c780c4d4d5fe1eb10271de56b70843ee4"
-    },
-    "c77db060": {
-     "id": "c77db060",
-     "nomor_demo": null,
-     "petugas": "Yayang",
-     "_hash": "287c1b21d87e522a0a939d9463606b4671fccb38814ed5a26ef5519498340aaf"
-    },
-    "318a97a7": {
-     "id": "318a97a7",
-     "nomor_demo": null,
-     "petugas": "Yayang",
-     "_hash": "32528084b52a1a71818c834c01ecbc3661d980db6b06763f1337cfe7f844f5d9"
-    },
-    "39b2f8f1": {
-     "id": "39b2f8f1",
-     "nomor_demo": null,
-     "petugas": "Yayang",
-     "_hash": "8a2f6a19d5a0c04c421c383211508bb1bd36c5c77369c929da7d474fb2c7fbfa"
-    },
-    "4e55baff": {
-     "id": "4e55baff",
-     "nomor_demo": "02",
-     "petugas": "Wayan Adi",
-     "_hash": "401c69e8d3bff61fe43219acb59f1ca9bd6e61cf1e12a7f8f4a55936b6202dbc"
-    },
-    "52c20e0c": {
-     "id": "52c20e0c",
-     "nomor_demo": null,
-     "petugas": "Yayang",
-     "_hash": "3acfa3a8c676098c18744b987e60f5e91f08fd5a32f5bd6c27802eaaedff9ae2"
-    },
-    "4beff4bb": {
-     "id": "4beff4bb",
-     "nomor_demo": "Wajo 01",
-     "petugas": "Risman",
-     "_hash": "c8ae5cf3a09d76038a4e668f9f38a6f6f0e902dad6017c8626157aa154089d08"
-    },
-    "70e1996e": {
-     "id": "70e1996e",
-     "nomor_demo": "Wajo 02",
-     "petugas": "Risman",
-     "_hash": "0902fba92d3bff517ba847f2b8afbab81cbacfe07a5f69f5e1bffbe7a80e6631"
-    },
-    "3e5bb627": {
-     "id": "3e5bb627",
-     "nomor_demo": "Luwu Utara 01",
-     "petugas": "Irham",
-     "_hash": "34735f57796eb96a1f7049dca43bec683102183f79789c00b7a62a092affc4d2"
-    },
-    "e95c12ba": {
-     "id": "e95c12ba",
-     "nomor_demo": "Luwu Utara 02",
-     "petugas": "Irham",
-     "_hash": "2123223ef608716c1806ad719f3acfaadbbde2f96e0de1cfbdcb6474389f0828"
-    },
-    "7b24eea3": {
-     "id": "7b24eea3",
-     "nomor_demo": "Wajo 03",
-     "petugas": "Risman",
-     "_hash": "b5c3940ee37305eca078fc97383c053933e4977e4178810d712217727755fc3d"
-    },
-    "a3bc48b8": {
-     "id": "a3bc48b8",
-     "nomor_demo": "PEG22090606-LUWU UTARA-IRHAM-03",
-     "petugas": "Irham",
-     "_hash": "796c063f72a2817f746dc75baad334446e64887dfc3454d99b7f510c28b65f24"
-    },
-    "efccb8bb": {
-     "id": "efccb8bb",
-     "nomor_demo": "Takalar 1",
-     "petugas": "Resky",
-     "_hash": "72ff9bf4edc94c6b33f66b6b29db3d6fc5b2ba62d5b63893e6f561e0ab3f8e7e"
-    },
-    "dee8ae7d": {
-     "id": "dee8ae7d",
-     "nomor_demo": "Gowa 1",
-     "petugas": "Resky",
-     "_hash": "1d444e57403d1676f2416717a139a323c0bbc7bfa6fbdda4bcae57ec640bff4f"
-    },
-    "3eaa350e": {
-     "id": "3eaa350e",
-     "nomor_demo": "03",
-     "petugas": "Wayan Adi",
-     "_hash": "aec93a15821ecf3eaf3da2586e0548759e3f81dc31433bf9e627df31b297c0f6"
-    },
-    "d713dfdf": {
-     "id": "d713dfdf",
-     "nomor_demo": "Bantaeng 03",
-     "petugas": "Arjuna",
-     "_hash": "a2cc541d1c993d5464537d02183df875ab7aa90e0604434554205b7588c37d87"
-    },
-    "371a6221": {
-     "id": "371a6221",
-     "nomor_demo": "04",
-     "petugas": "Wayan Adi",
-     "_hash": "1dcc0a3648a90293dd57d47f561ad5148e6da51a2a9e828e925d20d0ccbb2d70"
-    },
-    "c822590b": {
-     "id": "c822590b",
-     "nomor_demo": "05",
-     "petugas": "Wayan Adi",
-     "_hash": "f112905e52bb6d08a253d03d9424b2dc1235379b2e71923cdd57524e733282a7"
-    },
-    "20e7e4c9": {
-     "id": "20e7e4c9",
-     "nomor_demo": "Bone Usa 01",
-     "petugas": "Yayang",
-     "_hash": "1e6b76485ddd54706b188decd77f1615f57a715021e9910b9d3df7c8969af519"
-    },
-    "da002762": {
-     "petugas": "Arjuna",
-     "nomor_demo": "04",
-     "id": "da002762",
-     "koordinat": "-5.512582, 119.894388",
-     "petani": "Mancu",
-     "hp_petani": "085299948319",
-     "timing": "10-15",
-     "tgl_tanam": "2026-11-29T00:00:00",
-     "tgl_aplikasi": "2026-12-08T00:00:00",
-     "foto_fp_14": "thumbnail?id=",
-     "foto_cap_14": "thumbnail?id=",
-     "foto_cap_21": "thumbnail?id=",
-     "tgl_estimasi_fgd": "2027-01-08T00:00:00",
-     "_hash": "13b776cf425c050cc7c13ca6bc6d59301c56ee9f3deb22844a3187cc833e1f4a"
-    },
-    "8fee2384": {
-     "id": "8fee2384",
-     "nomor_demo": "Wajo 04",
-     "petugas": "Risman",
-     "_hash": "b17d12df2bd3d302fde8f40dc27d76c59c45c49ba9494367dc535247a2b52f82"
-    },
-    "2a27f5a5": {
-     "id": "2a27f5a5",
-     "nomor_demo": null,
-     "petugas": "Irham",
-     "_hash": "669b42eacc045ecd76acd8bfdf8ac360105b9d094ce6730a83fd3a763198a898"
-    }
-   }
-  },
-  "Demo Sul 2": {
-   "file_id": "1kNqo2Nikrhxx7wFO7QcDnpc2DNGgWEhBUr2PHxwZpXY",
-   "rows": {
-    "efccb8bb": {
-     "id": "efccb8bb",
-     "nomor_demo": "Takalar 1",
-     "petugas": "Resky",
-     "_hash": "0ca193bd1b8f4ec02708b029ad4f681b6207a20b2bd37745c541f3fab62f0e44"
-    },
-    "dee8ae7d": {
-     "id": "dee8ae7d",
-     "nomor_demo": "Gowa 1",
-     "petugas": "Resky",
-     "_hash": "50b0c1e1ab389a0501f81c01891f67f085d79930f2b91079b2a2364da7200f41"
-    }
-   }
   }
- },
- "fgd": {
-  "Demo SS": {
-   "file_id": "1r-zQjPc_zq8gK0rKVzeFcnZIcGDYuRA3TjtXcyjGH6g",
-   "rows": {}
-  },
-  "Demo SS1": {
-   "file_id": "10LvebAU0WOKW6waN9wTY76G3L0-oFHVHRdbTRY7nt7I",
-   "rows": {
-    "51b40267": {
-     "id": "51b40267",
-     "petugas": "Ristono",
-     "user_email": "ristonopalembang@gmail.com",
-     "_hash": "5c5a9419ee79536585851f4f756951739110df29737c2f31c413dd7b31922fc9"
-    },
-    "63428c7e": {
-     "id": "63428c7e",
-     "petugas": "Cahyo",
-     "user_email": "sahatsimanjuntak9044@gmail.com",
-     "_hash": "f0b1f7227c20edb0f897a606befbfb4e84a7358be7c716d03d3edb833383898f"
-    },
-    "92618a45": {
-     "id": "92618a45",
-     "petugas": "Didik Setiawan",
-     "user_email": "didiksolidarity97@gmail.com",
-     "_hash": "b06d81c83b483aabfd23180de061023b91bb03540b3b6c5ac51f833a94eec0d9"
-    }
-   }
-  },
-  "Demo SS2": {
-   "file_id": "1sJGHBPkl02KQR9TnIwAHyoKbHLSyuGN6Dy1tWgSeYBQ",
-   "rows": {
-    "51b40267": {
-     "id": "51b40267",
-     "petugas": "Ristono",
-     "user_email": "ristonopalembang@gmail.com",
-     "_hash": "2c777a9ca5ccdd96ec3a1822160d8b4e1f7d054277d4a7be9a85c2cb4847c54f"
-    },
-    "63428c7e": {
-     "id": "63428c7e",
-     "petugas": "Cahyo",
-     "user_email": "sahatsimanjuntak9044@gmail.com",
-     "_hash": "a7fa55fac8d20da97ab8d09e89d386523f2cbc4ffe5c204a41a11c19a507df3c"
-    },
-    "92618a45": {
-     "id": "92618a45",
-     "petugas": "Didik Setiawan",
-     "user_email": "didiksolidarity97@gmail.com",
-     "_hash": "4b9cb25eb7ac58fac2e3c1eea08c4553603b539ae0fcb9c9e9ba74a18b70add0"
-    }
-   }
-  },
-  "Demo EJ": {
-   "file_id": "1oI4O-T3OHCrnIdLQAK_JjQAMpYc-4xf5m3OPN1XrDK0",
-   "rows": {
-    "eece2655": {
-     "id": "eece2655",
-     "petugas": "",
-     "user_email": "mahamerucreative101@gmail.com",
-     "_hash": "cacf6bd57acafa508ef5745534f9fee0bde25814684b909c54debbc76ae5ff52"
-    }
-   }
-  },
-  "Demo SUL": {
-   "file_id": "13FCZTPcuPSsZPdd2feFqVZKPUlA2dfbQhOLxSoG2HmM",
-   "rows": {}
-  },
-  "Demo Sul 2": {
-   "file_id": "1kNqo2Nikrhxx7wFO7QcDnpc2DNGgWEhBUr2PHxwZpXY",
-   "rows": {
-    "37249366": {
-     "id": "37249366",
-     "petugas": "admin",
-     "user_email": "demoherbisida@gmail.com",
-     "_hash": "87c8f86a38a3cf52a5c342ea83ec9735a9d91e7bc3c733124f03a8772a98a9b5"
-    }
-   }
-  }
- }
 }

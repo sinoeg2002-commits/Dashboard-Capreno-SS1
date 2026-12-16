@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS",
   "id": "fa391278",
-  "detected_at": "2026-12-05T20:19:41Z",
+  "detected_at": "2026-12-16T20:20:06Z",
   "fields": {
     "petugas": "Anto Suwanto",
     "nomor_demo": "LamSel- SS- AS- 01",
@@ -31,16 +31,13 @@
     "cap_14_khusus": "2",
     "cap_14_performa": "3",
     "disukai_14": "Plot Capreno",
+    "alasan_14": "Plot Capreno lebih banyak gulma umum yg di kendalikan, sedangkan utk gulma teki yg terlalu besar >7 daun ttp hidup tapi toksik.\nCapreno masih dianggap bagus oleh petani",
     "foto_fp_21": "uc?export=view&id=",
-    "foto_cap_21": "uc?export=view&id="
+    "foto_cap_21": "uc?export=view&id=",
+    "tgl_estimasi_fgd": "1970-02-10T00:00:00"
   },
   "new_keys": [
-    "fp_14_umum",
-    "fp_14_khusus",
-    "fp_14_performa",
-    "cap_14_umum",
-    "cap_14_khusus",
-    "cap_14_performa",
-    "disukai_14"
+    "alasan_14",
+    "tgl_estimasi_fgd"
   ]
 }

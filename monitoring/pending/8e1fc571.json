@@ -1,0 +1,39 @@
+{
+  "sheet": "Demo SS",
+  "id": "8e1fc571",
+  "detected_at": "2026-12-17T20:19:11Z",
+  "fields": {
+    "petugas": "Anto Suwanto",
+    "id": "8e1fc571",
+    "lokasi": "Klaten, Kec. Penengahan, Kabupaten Lampung Selatan, Lampung, Indonesia",
+    "petani": "Margono",
+    "hp_petani": "082281540909",
+    "olah_tanah": "Tanpa olah tanah (menggunakan herbisida non selektif untuk land clearing)",
+    "pola_tanam": "Jagung - Jagung",
+    "gulma_sulit": "Elesuine indica / lulangan , Rottboellia exaltata / branjangan",
+    "timing": "10-15",
+    "tgl_tanam": "2026-12-01T00:00:00",
+    "tgl_aplikasi": "2026-12-17T00:00:00",
+    "foto_fp_21": "uc?export=view&id=",
+    "foto_cap_21": "uc?export=view&id=",
+    "foto_cap_0": "0 HSA",
+    "tgl_estimasi_fgd": "2027-01-10T00:00:00"
+  },
+  "new_keys": [
+    "petugas",
+    "id",
+    "lokasi",
+    "petani",
+    "hp_petani",
+    "olah_tanah",
+    "pola_tanam",
+    "gulma_sulit",
+    "timing",
+    "tgl_tanam",
+    "tgl_aplikasi",
+    "foto_fp_21",
+    "foto_cap_21",
+    "foto_cap_0",
+    "tgl_estimasi_fgd"
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:19:11Z",
+  "generated_at": "2026-12-19T20:19:00Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -253,10 +253,33 @@
           "_hash": "f5cb130e6a3a2ad7def6f75ee9d057816d29efef8ed175880fb8a5f9d80195cc"
         },
         "1ab2e536": {
-          "id": "1ab2e536",
-          "nomor_demo": "03",
           "petugas": "Afriza Adya",
-          "_hash": "029cab4f2935aba6d5d3705e6d7cb92bd315811d9816f6aa1ad322bf04fc5679"
+          "nomor_demo": "03",
+          "id": "1ab2e536",
+          "lokasi": "Labuhan Ratu, Kec. Kedaton, Kota Bandar Lampung, Lampung, Indonesia",
+          "koordinat": "-5.165471, 105.683352",
+          "petani": "Tyo andika",
+          "hp_petani": "085669526471",
+          "herbisida_fp": "Kayabas",
+          "varietas": "NK7328 (Sumo)",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Padi - Jagung",
+          "gulma_sulit": "Cyperus rotundus / tekian",
+          "timing": "10-15",
+          "tgl_tanam": "2026-11-22T00:00:00",
+          "tgl_aplikasi": "2026-12-11T00:00:00",
+          "fp_7_umum": "2",
+          "fp_7_khusus": "2",
+          "fp_7_performa": "3",
+          "cap_7_umum": "3",
+          "cap_7_khusus": "3",
+          "cap_7_performa": "2",
+          "disukai_7": "Plot Capreno",
+          "alasan_7": "Lebih banyak gulma yg bisa di kendalikan",
+          "foto_fp_21": "uc?export=view&id=",
+          "foto_cap_21": "uc?export=view&id=",
+          "tgl_estimasi_fgd": "2027-01-30T00:00:00",
+          "_hash": "a6997d1722a0eaaff22481b2e9649547d8457acb598b94c9fa5ffe574be253ba"
         },
         "d9e70518": {
           "petugas": "Anto Suwanto",
@@ -660,10 +683,33 @@
           "_hash": "cb64c07dd242dd201d97da8659d4cec9bb9ba768fcc69943c71147f582e9c5b0"
         },
         "19dd4a4b": {
-          "id": "19dd4a4b",
-          "nomor_demo": "04",
           "petugas": "Della",
-          "_hash": "9e9de9786e1f9ae53549d660dfb2b7a73ce8d3ba07d8889b7198c2fc644554e4"
+          "nomor_demo": "04",
+          "id": "19dd4a4b",
+          "lokasi": "Fajar Asri, Seputih Agung, Central Lampung Regency, Lampung, Indonesia",
+          "koordinat": "-4.931043, 105.104079",
+          "petani": "Bambang",
+          "hp_petani": "‪+62 877‑2126‑9462‬",
+          "herbisida_fp": "Sutrazin",
+          "varietas": "Bisi 18",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian , Cynodon dactylon / grinting , Rottboellia exaltata / branjangan",
+          "timing": "10-15",
+          "tgl_tanam": "2026-11-14T00:00:00",
+          "tgl_aplikasi": "2026-12-03T00:00:00",
+          "fp_7_umum": "2",
+          "fp_7_khusus": "2",
+          "fp_7_performa": "3",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "3",
+          "cap_7_performa": "3",
+          "disukai_7": "Plot Capreno",
+          "alasan_7": "Efikasi gulma bagus baik ke gulma umum maupun ke gulma yang sulit di kendalikan (Lulangan & Gelagah)",
+          "foto_fp_7": "uc?export=view&id=",
+          "foto_cap_7": "uc?export=view&id=",
+          "tgl_estimasi_fgd": "2026-12-25T00:00:00",
+          "_hash": "5f585de4fdbd83256c89cdc87eba57c630b51f11593156411d4ed791a62ec5f0"
         },
         "8b3b0d93": {
           "petugas": "Della",
@@ -692,7 +738,7 @@
           "foto_fp_7": "uc?export=view&id=",
           "foto_cap_7": "uc?export=view&id=",
           "tgl_estimasi_fgd": "2026-12-28T00:00:00",
-          "_hash": "ba5189ed5b83c92d10ef8d23ec3cc6ae033d74c04651ae70c8095f16103fbbc8"
+          "_hash": "7159ed278cedbab7553fea7a1bfc49bdf0c03efbd87a9eb1d16eb7d0bc127c8b"
         }
       }
     },
@@ -1197,6 +1243,7 @@
           "nomor_demo": "01",
           "id": "a9aa1997",
           "lokasi": "Sipatuo, Kec. Patampanua, Kabupaten Pinrang, Sulawesi Selatan, Indonesia",
+          "koordinat": "-3.691907, 119.703413",
           "petani": "Ilham",
           "hp_petani": "+62 822-9161-6142",
           "herbisida_fp": "Cornbelt",
@@ -1206,6 +1253,9 @@
           "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian",
           "tgl_tanam": "2026-11-15T00:00:00",
           "tgl_aplikasi": "2026-12-08T00:00:00",
+          "fp_7_umum": "2",
+          "fp_7_khusus": "2",
+          "fp_7_performa": "4",
           "cap_7_umum": "3",
           "cap_7_khusus": "3",
           "cap_7_performa": "4",
@@ -1215,7 +1265,7 @@
           "foto_cap_14": "thumbnail?id=",
           "foto_cap_21": "thumbnail?id=",
           "tgl_estimasi_fgd": "2027-01-15T00:00:00",
-          "_hash": "99ad7e546bd10dc848ab3a271c6d5e971eca078483c516f45025fd87cdb06ee3"
+          "_hash": "cc295ce570461bd68c73b871da2365fc80185b6582dd9b26655dafd2bb102f3b"
         },
         "a8b6a6f6": {
           "petugas": "Muhaemin B",
@@ -1293,6 +1343,33 @@
           "foto_cap_21": "thumbnail?id=",
           "tgl_estimasi_fgd": "2026-12-30T00:00:00",
           "_hash": "dbbfc5cc683813146c257341c49e6216239dbf7a64e22270eadf1009be664cb3"
+        },
+        "ce2636a9": {
+          "petugas": "Zulkadri",
+          "nomor_demo": "02",
+          "id": "ce2636a9",
+          "lokasi": "7PV4+PP7, Sipatuo, Kec. Patampanua, Kabupaten Pinrang, Sulawesi Selatan 90516, Indonesia",
+          "koordinat": "-3.694482, 119.711070",
+          "petani": "Hasan",
+          "hp_petani": "+62 815-5522-6714",
+          "herbisida_fp": "Abasri",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian , Cynodon dactylon / grinting",
+          "tgl_tanam": "2026-12-03T00:00:00",
+          "tgl_aplikasi": "2026-12-09T00:00:00",
+          "fp_7_umum": "1",
+          "fp_7_khusus": "1",
+          "fp_7_performa": "3",
+          "cap_7_umum": "2",
+          "cap_7_khusus": "2",
+          "cap_7_performa": "4",
+          "disukai_7": "Plot Capreno",
+          "foto_fp_14": "thumbnail?id=",
+          "foto_cap_14": "thumbnail?id=",
+          "foto_cap_21": "thumbnail?id=",
+          "tgl_estimasi_fgd": "2027-01-12T00:00:00",
+          "_hash": "6cd7b77e9cbca5704fffe18da7462a1d9848bd2f8d2569896d9f7c7c97f62896"
         }
       }
     }

@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS",
   "id": "1ab2e536",
-  "detected_at": "2026-12-11T20:19:36Z",
+  "detected_at": "2026-12-19T20:19:00Z",
   "fields": {
     "petugas": "Afriza Adya",
     "nomor_demo": "03",
@@ -18,11 +18,26 @@
     "timing": "10-15",
     "tgl_tanam": "2026-11-22T00:00:00",
     "tgl_aplikasi": "2026-12-11T00:00:00",
+    "fp_7_umum": "2",
+    "fp_7_khusus": "2",
+    "fp_7_performa": "3",
+    "cap_7_umum": "3",
+    "cap_7_khusus": "3",
+    "cap_7_performa": "2",
+    "disukai_7": "Plot Capreno",
+    "alasan_7": "Lebih banyak gulma yg bisa di kendalikan",
     "foto_fp_21": "uc?export=view&id=",
     "foto_cap_21": "uc?export=view&id=",
     "tgl_estimasi_fgd": "2027-01-30T00:00:00"
   },
   "new_keys": [
-    "(demo baru)"
+    "fp_7_umum",
+    "fp_7_khusus",
+    "fp_7_performa",
+    "cap_7_umum",
+    "cap_7_khusus",
+    "cap_7_performa",
+    "disukai_7",
+    "alasan_7"
   ]
 }

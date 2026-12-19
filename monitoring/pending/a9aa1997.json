@@ -1,12 +1,13 @@
 {
   "sheet": "Demo Sul 2",
   "id": "a9aa1997",
-  "detected_at": "2026-12-16T20:20:06Z",
+  "detected_at": "2026-12-19T20:19:00Z",
   "fields": {
     "petugas": "Zulkadri",
     "nomor_demo": "01",
     "id": "a9aa1997",
     "lokasi": "Sipatuo, Kec. Patampanua, Kabupaten Pinrang, Sulawesi Selatan, Indonesia",
+    "koordinat": "-3.691907, 119.703413",
     "petani": "Ilham",
     "hp_petani": "+62 822-9161-6142",
     "herbisida_fp": "Cornbelt",
@@ -16,6 +17,9 @@
     "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian",
     "tgl_tanam": "2026-11-15T00:00:00",
     "tgl_aplikasi": "2026-12-08T00:00:00",
+    "fp_7_umum": "2",
+    "fp_7_khusus": "2",
+    "fp_7_performa": "4",
     "cap_7_umum": "3",
     "cap_7_khusus": "3",
     "cap_7_performa": "4",
@@ -27,27 +31,9 @@
     "tgl_estimasi_fgd": "2027-01-15T00:00:00"
   },
   "new_keys": [
-    "petugas",
-    "nomor_demo",
-    "id",
-    "lokasi",
-    "petani",
-    "hp_petani",
-    "herbisida_fp",
-    "varietas",
-    "olah_tanah",
-    "pola_tanam",
-    "gulma_sulit",
-    "tgl_tanam",
-    "tgl_aplikasi",
-    "cap_7_umum",
-    "cap_7_khusus",
-    "cap_7_performa",
-    "disukai_7",
-    "alasan_7",
-    "foto_fp_14",
-    "foto_cap_14",
-    "foto_cap_21",
-    "tgl_estimasi_fgd"
+    "koordinat",
+    "fp_7_umum",
+    "fp_7_khusus",
+    "fp_7_performa"
   ]
 }

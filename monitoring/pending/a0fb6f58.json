@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS",
   "id": "a0fb6f58",
-  "detected_at": "2026-12-15T20:21:18Z",
+  "detected_at": "2026-12-20T20:19:50Z",
   "fields": {
     "petugas": "Hendrik Putra Remaja",
     "nomor_demo": "Hendrik, 02",
@@ -15,7 +15,7 @@
     "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
     "pola_tanam": "Jagung - Jagung",
     "gulma_sulit": "Elesuine indica / lulangan , Cyperus rotundus / tekian , Cynodon dactylon / grinting , Rottboellia exaltata / branjangan , Euphorbia heterophylla",
-    "timing": "10-15",
+    "timing": "16-20",
     "tgl_tanam": "2026-11-07T00:00:00",
     "tgl_aplikasi": "2026-11-25T00:00:00",
     "fp_7_umum": "4",
@@ -44,12 +44,6 @@
     "tgl_estimasi_fgd": "2027-01-03T00:00:00"
   },
   "new_keys": [
-    "fp_21_umum",
-    "fp_21_khusus",
-    "fp_21_performa",
-    "cap_21_umum",
-    "cap_21_khusus",
-    "cap_21_performa",
-    "disukai_21"
+    "timing"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS",
   "id": "4e03451c",
-  "detected_at": "2026-12-03T20:21:21Z",
+  "detected_at": "2026-12-20T20:19:50Z",
   "fields": {
     "petugas": "Lutfi Fauzi",
     "nomor_demo": "01",
@@ -14,7 +14,6 @@
     "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
     "pola_tanam": "Jagung - Jagung",
     "gulma_sulit": "Rottboellia exaltata / branjangan",
-    "timing": ">30",
     "fp_7_umum": "2",
     "fp_7_khusus": "2",
     "fp_7_performa": "4",
@@ -32,9 +31,29 @@
     "disukai_14": "Plot Capreno",
     "alasan_14": "Lahan bersih dari gulma",
     "foto_fp_21": "uc?export=view&id=",
-    "foto_cap_21": "uc?export=view&id="
+    "foto_cap_21": "uc?export=view&id=",
+    "tgl_estimasi_fgd": "1970-02-10T00:00:00"
   },
   "new_keys": [
+    "petugas",
+    "nomor_demo",
+    "id",
+    "lokasi",
+    "koordinat",
+    "petani",
+    "herbisida_fp",
+    "varietas",
+    "olah_tanah",
+    "pola_tanam",
+    "gulma_sulit",
+    "fp_7_umum",
+    "fp_7_khusus",
+    "fp_7_performa",
+    "cap_7_umum",
+    "cap_7_khusus",
+    "cap_7_performa",
+    "disukai_7",
+    "alasan_7",
     "fp_14_umum",
     "fp_14_khusus",
     "fp_14_performa",
@@ -42,6 +61,9 @@
     "cap_14_khusus",
     "cap_14_performa",
     "disukai_14",
-    "alasan_14"
+    "alasan_14",
+    "foto_fp_21",
+    "foto_cap_21",
+    "tgl_estimasi_fgd"
   ]
 }

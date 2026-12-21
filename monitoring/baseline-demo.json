@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:19:50Z",
+  "generated_at": "2026-12-21T20:18:48Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -652,10 +652,17 @@
           "cap_14_performa": "3",
           "disukai_14": "Plot Capreno",
           "alasan_14": "Plot Capreno lebih banyak gulma umum yg di kendalikan, sedangkan utk gulma teki yg terlalu besar >7 daun ttp hidup tapi toksik.\nCapreno masih dianggap bagus oleh petani",
+          "fp_21_umum": "3",
+          "fp_21_khusus": "2",
+          "fp_21_performa": "3",
+          "cap_21_umum": "3",
+          "cap_21_khusus": "2",
+          "cap_21_performa": "4",
+          "disukai_21": "Plot Capreno",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-          "_hash": "2877cc6b8d9cdcf2ca1d728fbe4e08fcd1d1ff8d42f1af44f1fa955a125754b4"
+          "_hash": "95353323eed4a0e95852ec0ec8d34a25ac2862ec04131f6e2ece1d05b611b9e5"
         },
         "d747612f": {
           "petugas": "Lutfi Fauzi",
@@ -912,6 +919,39 @@
           "foto_cap_0": "0 HSA",
           "tgl_estimasi_fgd": "2027-01-10T00:00:00",
           "_hash": "9fbcc54ba8612d4f5dc02292d0de04ccc6d64200f6e93a1d824174099f5f158a"
+        },
+        "985d2bc8": {
+          "petugas": "Anto Suwanto",
+          "nomor_demo": "Lamsel-SS-AS-05",
+          "id": "985d2bc8",
+          "lokasi": "Gandri, Kec. Penengahan, Kabupaten Lampung Selatan, Lampung, Indonesia",
+          "petani": "Carto",
+          "hp_petani": "085380035419",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan , Rottboellia exaltata / branjangan",
+          "timing": "10-15",
+          "tgl_tanam": "2026-12-09T00:00:00",
+          "tgl_aplikasi": "2026-12-21T00:00:00",
+          "foto_fp_21": "uc?export=view&id=",
+          "foto_cap_21": "uc?export=view&id=",
+          "foto_cap_0": "05",
+          "tgl_estimasi_fgd": "2027-01-18T00:00:00",
+          "_hash": "d0918789329328c5ce8f7d1a324a5191ff76ad17e7b1c05c79a45965960b6593"
+        },
+        "630075c8": {
+          "petugas": "Afriza Adya",
+          "nomor_demo": "04",
+          "id": "630075c8",
+          "lokasi": "Bandar Agung, Kec. Bandar Sribawono, Kabupaten Lampung Timur, Lampung, Indonesia",
+          "koordinat": "-5.292595, 105.693910",
+          "petani": "Eko",
+          "hp_petani": "085379664747",
+          "timing": ">30",
+          "foto_fp_21": "uc?export=view&id=",
+          "foto_cap_21": "uc?export=view&id=",
+          "tgl_estimasi_fgd": "1970-02-10T00:00:00",
+          "_hash": "3eca0282090e452b382b1511040c78eac889db0c13ee7df861bc113885b24a01"
         }
       }
     },
@@ -1973,7 +2013,26 @@
           "foto_cap_14": "thumbnail?id=",
           "foto_cap_21": "thumbnail?id=",
           "tgl_estimasi_fgd": "2027-01-12T00:00:00",
-          "_hash": "6cd7b77e9cbca5704fffe18da7462a1d9848bd2f8d2569896d9f7c7c97f62896"
+          "_hash": "0a8bb533ae647b243b965405075639f82afa830d7e96c3b33e0ef5fc2ce1e513"
+        },
+        "5bcdfd9a": {
+          "petugas": "A. Akbar",
+          "nomor_demo": "01",
+          "id": "5bcdfd9a",
+          "petani": "Baharuddin",
+          "hp_petani": "083196478019",
+          "herbisida_fp": "Kayabas",
+          "varietas": "Suma sakti",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Padi - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan , Bata-bata (daun sempit)",
+          "tgl_tanam": "2026-12-01T00:00:00",
+          "tgl_aplikasi": "2026-12-15T00:00:00",
+          "foto_fp_14": "thumbnail?id=",
+          "foto_cap_14": "thumbnail?id=",
+          "foto_cap_21": "thumbnail?id=",
+          "tgl_estimasi_fgd": "2027-01-10T00:00:00",
+          "_hash": "035856aaa65281c3a70d114727448f77d7242863c58fa0c1a6ca0e5b67de13e0"
         }
       }
     }

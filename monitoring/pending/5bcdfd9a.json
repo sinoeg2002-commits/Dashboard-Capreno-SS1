@@ -1,0 +1,41 @@
+{
+  "sheet": "Demo Sul 2",
+  "id": "5bcdfd9a",
+  "detected_at": "2026-12-21T20:18:48Z",
+  "fields": {
+    "petugas": "A. Akbar",
+    "nomor_demo": "01",
+    "id": "5bcdfd9a",
+    "petani": "Baharuddin",
+    "hp_petani": "083196478019",
+    "herbisida_fp": "Kayabas",
+    "varietas": "Suma sakti",
+    "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+    "pola_tanam": "Padi - Jagung",
+    "gulma_sulit": "Elesuine indica / lulangan , Bata-bata (daun sempit)",
+    "tgl_tanam": "2026-12-01T00:00:00",
+    "tgl_aplikasi": "2026-12-15T00:00:00",
+    "foto_fp_14": "thumbnail?id=",
+    "foto_cap_14": "thumbnail?id=",
+    "foto_cap_21": "thumbnail?id=",
+    "tgl_estimasi_fgd": "2027-01-10T00:00:00"
+  },
+  "new_keys": [
+    "petugas",
+    "nomor_demo",
+    "id",
+    "petani",
+    "hp_petani",
+    "herbisida_fp",
+    "varietas",
+    "olah_tanah",
+    "pola_tanam",
+    "gulma_sulit",
+    "tgl_tanam",
+    "tgl_aplikasi",
+    "foto_fp_14",
+    "foto_cap_14",
+    "foto_cap_21",
+    "tgl_estimasi_fgd"
+  ]
+}

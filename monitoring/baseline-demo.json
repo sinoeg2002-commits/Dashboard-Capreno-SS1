@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:18:48Z",
+  "generated_at": "2026-12-22T20:18:42Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -952,6 +952,24 @@
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
           "_hash": "3eca0282090e452b382b1511040c78eac889db0c13ee7df861bc113885b24a01"
+        },
+        "b7df534a": {
+          "petugas": "Anto Suwanto",
+          "nomor_demo": "Lamsel-SS-AS-06",
+          "id": "b7df534a",
+          "lokasi": "Sumber Sari, Kec. Sragi, Kabupaten Lampung Selatan, Lampung, Indonesia",
+          "petani": "Rakimin",
+          "hp_petani": "085380416428",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan , Cynodon dactylon / grinting",
+          "timing": "10-15",
+          "tgl_tanam": "2026-12-07T00:00:00",
+          "tgl_aplikasi": "2026-12-22T00:00:00",
+          "foto_fp_21": "uc?export=view&id=",
+          "foto_cap_21": "uc?export=view&id=",
+          "tgl_estimasi_fgd": "2027-01-16T00:00:00",
+          "_hash": "9394bc574785cf3b0de184cb0ea14223244e3ea01b9baabe8766d978dc1e1378"
         }
       }
     },
@@ -1679,6 +1697,43 @@
           "nomor_demo": "",
           "petugas": "Desy_Fitria",
           "_hash": "5e2e41a1fbef67f4715c99729d1f7b2408d265b189ef207f0ad0932279dc7caf"
+        },
+        "295813f6": {
+          "petugas": "Syahru Ramadhan",
+          "nomor_demo": "01 Dompu",
+          "id": "295813f6",
+          "lokasi": "Kec. Pekat, Kabupaten Dompu, Nusa Tenggara Bar., Indonesia",
+          "koordinat": "-8.245140, 117.756262",
+          "petani": "Zulkifli",
+          "hp_petani": "+62 823-4233-4651",
+          "herbisida_fp": "Gisentro",
+          "varietas": "NK6172 (Perkasa)",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan",
+          "timing": "10-15",
+          "tgl_tanam": "2026-10-28T00:00:00",
+          "tgl_aplikasi": "2026-11-10T00:00:00",
+          "fp_7_umum": "2",
+          "fp_7_khusus": "1",
+          "fp_7_performa": "1",
+          "cap_7_umum": "3",
+          "cap_7_khusus": "3",
+          "cap_7_performa": "3",
+          "disukai_7": "Plot Capreno",
+          "alasan_7": "Gulma mati",
+          "fp_14_umum": "1",
+          "fp_14_khusus": "1",
+          "fp_14_performa": "1",
+          "cap_14_umum": "3",
+          "cap_14_khusus": "4",
+          "cap_14_performa": "4",
+          "disukai_14": "Plot Capreno",
+          "alasan_14": "Rumputnya brlum tumbuh",
+          "foto_fp_0": "uc?export=view&id=",
+          "foto_cap_0": "uc?export=view&id=",
+          "tgl_estimasi_fgd": "2026-12-07T00:00:00",
+          "_hash": "24163a3467d14831de78e49e9852ade9ab23d5544a4a82ea21f8c485f79cde1b"
         }
       }
     },
@@ -1961,11 +2016,18 @@
           "cap_7_performa": "4",
           "disukai_7": "Plot Capreno",
           "alasan_7": "Gulma nampak kelihatan menguning kering, tanaman jagung tumbuh normal",
+          "fp_14_umum": "2",
+          "fp_14_khusus": "2",
+          "fp_14_performa": "4",
+          "cap_14_umum": "4",
+          "cap_14_khusus": "3",
+          "cap_14_performa": "2",
+          "disukai_14": "Plot FP",
           "foto_fp_14": "thumbnail?id=",
           "foto_cap_14": "thumbnail?id=",
           "foto_cap_21": "thumbnail?id=",
           "tgl_estimasi_fgd": "2026-12-24T00:00:00",
-          "_hash": "beba7a14940986e79dccd4a64d4b563cdda085cfd9352bece3a8fb28c9954cb4"
+          "_hash": "011321b2ba95a7a40887a6ff41ad8d65cd4f3da82084dadf1e55641643e89cf8"
         },
         "2ea02555": {
           "petugas": "Bahtiar Kila",

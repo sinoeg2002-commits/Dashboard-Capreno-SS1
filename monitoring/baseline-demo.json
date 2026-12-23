@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:18:42Z",
+  "generated_at": "2026-12-23T20:18:36Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -659,10 +659,12 @@
           "cap_21_khusus": "2",
           "cap_21_performa": "4",
           "disukai_21": "Plot Capreno",
+          "alasan_21": "Setelah umur ini hampir keadaan gulma imbang karna ada beberapa plot Capreno yg newgrowth.\nKelebihannya performa tanaman Capreno lebih bagus",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-          "_hash": "95353323eed4a0e95852ec0ec8d34a25ac2862ec04131f6e2ece1d05b611b9e5"
+          "data_fgd": "Buka",
+          "_hash": "be811180bfb1d5915f28026b3e711f66c8f5432de209045784702b0af217c972"
         },
         "d747612f": {
           "petugas": "Lutfi Fauzi",
@@ -880,10 +882,16 @@
           "timing": "10-15",
           "tgl_tanam": "2026-12-04T00:00:00",
           "tgl_aplikasi": "2026-12-16T00:00:00",
+          "fp_7_umum": "4",
+          "fp_7_khusus": "3",
+          "fp_7_performa": "4",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "4",
+          "cap_7_performa": "3",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "2027-01-13T00:00:00",
-          "_hash": "d75b00cf09845bb6fb7c544c5df7ea2169c752cb45fe3b971c2d472a9be9da31"
+          "_hash": "217e3d1bb2c596c6454888ab2dfccf339a548ed1b5845c88cf3c45797a9a38df"
         },
         "2b84ec05": {
           "petugas": "Anto Suwanto",
@@ -897,10 +905,17 @@
           "timing": "10-15",
           "tgl_tanam": "2026-12-04T00:00:00",
           "tgl_aplikasi": "2026-12-16T00:00:00",
+          "fp_7_umum": "4",
+          "fp_7_khusus": "3",
+          "fp_7_performa": "4",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "3",
+          "cap_7_performa": "3",
+          "disukai_7": "Plot FP",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-          "_hash": "5e74cb4cd29c56127b912a01a0a4e3724bb8513f2eba0424e9be73ec53b0cc9b"
+          "_hash": "3fd97d39a706c60dcbe4c40890a526b26b96a007a98d155c8f5edc304c27fe83"
         },
         "8e1fc571": {
           "petugas": "Anto Suwanto",
@@ -970,6 +985,21 @@
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "2027-01-16T00:00:00",
           "_hash": "9394bc574785cf3b0de184cb0ea14223244e3ea01b9baabe8766d978dc1e1378"
+        },
+        "ef266b8c": {
+          "petugas": "Anto Suwanto",
+          "nomor_demo": "Lamsel",
+          "id": "ef266b8c",
+          "lokasi": "Bangun Rejo, Kec. Ketapang, Kabupaten Lampung Selatan, Lampung, Indonesia",
+          "petani": "Winten",
+          "hp_petani": "085709805046",
+          "timing": "10-15",
+          "tgl_tanam": "2026-12-12T00:00:00",
+          "tgl_aplikasi": "2026-12-23T00:00:00",
+          "foto_fp_21": "uc?export=view&id=",
+          "foto_cap_21": "uc?export=view&id=",
+          "tgl_estimasi_fgd": "2027-01-21T00:00:00",
+          "_hash": "28727cd577e7bf75df3d283f7feebf007abc38b5376a06e2ae37e900067391ac"
         }
       }
     },

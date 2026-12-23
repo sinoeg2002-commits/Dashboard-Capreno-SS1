@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS",
   "id": "2b84ec05",
-  "detected_at": "2026-12-16T20:20:06Z",
+  "detected_at": "2026-12-23T20:18:36Z",
   "fields": {
     "petugas": "Anto Suwanto",
     "id": "2b84ec05",
@@ -14,24 +14,24 @@
     "timing": "10-15",
     "tgl_tanam": "2026-12-04T00:00:00",
     "tgl_aplikasi": "2026-12-16T00:00:00",
+    "fp_7_umum": "4",
+    "fp_7_khusus": "3",
+    "fp_7_performa": "4",
+    "cap_7_umum": "4",
+    "cap_7_khusus": "3",
+    "cap_7_performa": "3",
+    "disukai_7": "Plot FP",
     "foto_fp_21": "uc?export=view&id=",
     "foto_cap_21": "uc?export=view&id=",
     "tgl_estimasi_fgd": "1970-02-10T00:00:00"
   },
   "new_keys": [
-    "petugas",
-    "id",
-    "lokasi",
-    "petani",
-    "hp_petani",
-    "olah_tanah",
-    "pola_tanam",
-    "gulma_sulit",
-    "timing",
-    "tgl_tanam",
-    "tgl_aplikasi",
-    "foto_fp_21",
-    "foto_cap_21",
-    "tgl_estimasi_fgd"
+    "fp_7_umum",
+    "fp_7_khusus",
+    "fp_7_performa",
+    "cap_7_umum",
+    "cap_7_khusus",
+    "cap_7_performa",
+    "disukai_7"
   ]
 }

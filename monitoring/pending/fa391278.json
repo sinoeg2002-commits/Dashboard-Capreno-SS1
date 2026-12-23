@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS",
   "id": "fa391278",
-  "detected_at": "2026-12-21T20:18:48Z",
+  "detected_at": "2026-12-23T20:18:36Z",
   "fields": {
     "petugas": "Anto Suwanto",
     "nomor_demo": "LamSel- SS- AS- 01",
@@ -39,17 +39,14 @@
     "cap_21_khusus": "2",
     "cap_21_performa": "4",
     "disukai_21": "Plot Capreno",
+    "alasan_21": "Setelah umur ini hampir keadaan gulma imbang karna ada beberapa plot Capreno yg newgrowth.\nKelebihannya performa tanaman Capreno lebih bagus",
     "foto_fp_21": "uc?export=view&id=",
     "foto_cap_21": "uc?export=view&id=",
-    "tgl_estimasi_fgd": "1970-02-10T00:00:00"
+    "tgl_estimasi_fgd": "1970-02-10T00:00:00",
+    "data_fgd": "Buka"
   },
   "new_keys": [
-    "fp_21_umum",
-    "fp_21_khusus",
-    "fp_21_performa",
-    "cap_21_umum",
-    "cap_21_khusus",
-    "cap_21_performa",
-    "disukai_21"
+    "alasan_21",
+    "data_fgd"
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "sheet": "Demo SS",
+  "id": "ef266b8c",
+  "detected_at": "2026-12-23T20:18:36Z",
+  "fields": {
+    "petugas": "Anto Suwanto",
+    "nomor_demo": "Lamsel",
+    "id": "ef266b8c",
+    "lokasi": "Bangun Rejo, Kec. Ketapang, Kabupaten Lampung Selatan, Lampung, Indonesia",
+    "petani": "Winten",
+    "hp_petani": "085709805046",
+    "timing": "10-15",
+    "tgl_tanam": "2026-12-12T00:00:00",
+    "tgl_aplikasi": "2026-12-23T00:00:00",
+    "foto_fp_21": "uc?export=view&id=",
+    "foto_cap_21": "uc?export=view&id=",
+    "tgl_estimasi_fgd": "2027-01-21T00:00:00"
+  },
+  "new_keys": [
+    "petugas",
+    "nomor_demo",
+    "id",
+    "lokasi",
+    "petani",
+    "hp_petani",
+    "timing",
+    "tgl_tanam",
+    "tgl_aplikasi",
+    "foto_fp_21",
+    "foto_cap_21",
+    "tgl_estimasi_fgd"
+  ]
+}

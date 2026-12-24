@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:18:36Z",
+  "generated_at": "2026-12-24T20:19:34Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -664,7 +664,10 @@
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
           "data_fgd": "Buka",
-          "_hash": "be811180bfb1d5915f28026b3e711f66c8f5432de209045784702b0af217c972"
+          "hasil_fgd_demo": "Hasil yg di dapat dari pengamatan lahan jagung Bp Mukaji",
+          "foto_fgd_1": "Demo_Images/fa391278.Foto 1 FGD.094020.jpg",
+          "foto_fgd_2": "Demo_Images/fa391278.Foto 2 FGD.094020.jpg",
+          "_hash": "ab763be4a2b214c99ee7135bdf3435edbb7eaa3d2510f27451bcf49d6f226bb0"
         },
         "d747612f": {
           "petugas": "Lutfi Fauzi",
@@ -906,19 +909,21 @@
           "tgl_tanam": "2026-12-04T00:00:00",
           "tgl_aplikasi": "2026-12-16T00:00:00",
           "fp_7_umum": "4",
-          "fp_7_khusus": "3",
+          "fp_7_khusus": "4",
           "fp_7_performa": "4",
           "cap_7_umum": "4",
           "cap_7_khusus": "3",
           "cap_7_performa": "3",
           "disukai_7": "Plot FP",
+          "alasan_7": "Gulma di plot FP cenderung lebih bersih & performa tanaman lebih bagus tetap hijau",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-          "_hash": "3fd97d39a706c60dcbe4c40890a526b26b96a007a98d155c8f5edc304c27fe83"
+          "_hash": "9d5e27c91a7a93ecf9feb9e89812f6aac34624dd46c49de11df5d6ab7b342d7e"
         },
         "8e1fc571": {
           "petugas": "Anto Suwanto",
+          "nomor_demo": "Lamsel-SS-AS-04",
           "id": "8e1fc571",
           "lokasi": "Klaten, Kec. Penengahan, Kabupaten Lampung Selatan, Lampung, Indonesia",
           "petani": "Margono",
@@ -929,11 +934,19 @@
           "timing": "16-20",
           "tgl_tanam": "2026-12-01T00:00:00",
           "tgl_aplikasi": "2026-12-17T00:00:00",
+          "fp_7_umum": "4",
+          "fp_7_khusus": "4",
+          "fp_7_performa": "4",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "3",
+          "cap_7_performa": "2",
+          "disukai_7": "Plot FP",
+          "alasan_7": "Gulma di FP lebih tuntas & performa tanaman lebih subur/bagus",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "foto_cap_0": "0 HSA",
           "tgl_estimasi_fgd": "2027-01-10T00:00:00",
-          "_hash": "9fbcc54ba8612d4f5dc02292d0de04ccc6d64200f6e93a1d824174099f5f158a"
+          "_hash": "b72c653fbe9d2762191c58fe3cb1e19a50fed0b32c7e0ebb51baf6bdee3621c4"
         },
         "985d2bc8": {
           "petugas": "Anto Suwanto",
@@ -962,11 +975,15 @@
           "koordinat": "-5.292595, 105.693910",
           "petani": "Eko",
           "hp_petani": "085379664747",
+          "herbisida_fp": "Neocron",
+          "olah_tanah": "Tanpa olah tanah (menggunakan herbisida non selektif untuk land clearing)",
+          "pola_tanam": "Jagung - Jagung , Jagung - Singkong",
+          "gulma_sulit": "Cyperus rotundus / tekian",
           "timing": ">30",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-          "_hash": "3eca0282090e452b382b1511040c78eac889db0c13ee7df861bc113885b24a01"
+          "_hash": "cb316ddd62953f8d0b474b71a1d97f55040295257eea5371218324d54ba35b70"
         },
         "b7df534a": {
           "petugas": "Anto Suwanto",

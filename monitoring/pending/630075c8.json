@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS",
   "id": "630075c8",
-  "detected_at": "2026-12-21T20:18:48Z",
+  "detected_at": "2026-12-24T20:19:34Z",
   "fields": {
     "petugas": "Afriza Adya",
     "nomor_demo": "04",
@@ -10,22 +10,19 @@
     "koordinat": "-5.292595, 105.693910",
     "petani": "Eko",
     "hp_petani": "085379664747",
+    "herbisida_fp": "Neocron",
+    "olah_tanah": "Tanpa olah tanah (menggunakan herbisida non selektif untuk land clearing)",
+    "pola_tanam": "Jagung - Jagung , Jagung - Singkong",
+    "gulma_sulit": "Cyperus rotundus / tekian",
     "timing": ">30",
     "foto_fp_21": "uc?export=view&id=",
     "foto_cap_21": "uc?export=view&id=",
     "tgl_estimasi_fgd": "1970-02-10T00:00:00"
   },
   "new_keys": [
-    "petugas",
-    "nomor_demo",
-    "id",
-    "lokasi",
-    "koordinat",
-    "petani",
-    "hp_petani",
-    "timing",
-    "foto_fp_21",
-    "foto_cap_21",
-    "tgl_estimasi_fgd"
+    "herbisida_fp",
+    "olah_tanah",
+    "pola_tanam",
+    "gulma_sulit"
   ]
 }

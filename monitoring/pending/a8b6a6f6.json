@@ -1,10 +1,10 @@
 {
   "sheet": "Demo Sul 2",
   "id": "a8b6a6f6",
-  "detected_at": "2026-12-17T20:19:11Z",
+  "detected_at": "2026-12-25T20:18:38Z",
   "fields": {
     "petugas": "Muhaemin B",
-    "nomor_demo": "eming",
+    "nomor_demo": "1",
     "id": "a8b6a6f6",
     "lokasi": "Temban, Kec. Enrekang, Kabupaten Enrekang, Sulawesi Selatan, Indonesia",
     "koordinat": "-3.493787, 119.721159",
@@ -20,21 +20,22 @@
     "fp_7_umum": "3",
     "fp_7_khusus": "3",
     "fp_7_performa": "4",
-    "cap_7_umum": "3",
-    "cap_7_khusus": "3",
-    "cap_7_performa": "4",
+    "cap_7_umum": "1",
+    "cap_7_khusus": "1",
+    "cap_7_performa": "1",
+    "disukai_7": "Plot FP",
+    "alasan_7": "tidak toxic ke tanaman jagung",
     "foto_fp_14": "thumbnail?id=",
     "foto_cap_14": "thumbnail?id=",
     "foto_cap_21": "thumbnail?id=",
     "tgl_estimasi_fgd": "2027-01-06T00:00:00"
   },
   "new_keys": [
-    "koordinat",
-    "fp_7_umum",
-    "fp_7_khusus",
-    "fp_7_performa",
+    "nomor_demo",
     "cap_7_umum",
     "cap_7_khusus",
-    "cap_7_performa"
+    "cap_7_performa",
+    "disukai_7",
+    "alasan_7"
   ]
 }

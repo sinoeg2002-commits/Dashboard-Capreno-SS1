@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:19:34Z",
+  "generated_at": "2026-12-25T20:18:38Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -976,6 +976,7 @@
           "petani": "Eko",
           "hp_petani": "085379664747",
           "herbisida_fp": "Neocron",
+          "varietas": "P55",
           "olah_tanah": "Tanpa olah tanah (menggunakan herbisida non selektif untuk land clearing)",
           "pola_tanam": "Jagung - Jagung , Jagung - Singkong",
           "gulma_sulit": "Cyperus rotundus / tekian",
@@ -983,7 +984,7 @@
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-          "_hash": "cb316ddd62953f8d0b474b71a1d97f55040295257eea5371218324d54ba35b70"
+          "_hash": "90db42768d0808c9b64550be7ff415ff57ba96c50e5d7b1ea86138e712066bb2"
         },
         "b7df534a": {
           "petugas": "Anto Suwanto",
@@ -2015,7 +2016,7 @@
         },
         "a8b6a6f6": {
           "petugas": "Muhaemin B",
-          "nomor_demo": "eming",
+          "nomor_demo": "1",
           "id": "a8b6a6f6",
           "lokasi": "Temban, Kec. Enrekang, Kabupaten Enrekang, Sulawesi Selatan, Indonesia",
           "koordinat": "-3.493787, 119.721159",
@@ -2031,14 +2032,16 @@
           "fp_7_umum": "3",
           "fp_7_khusus": "3",
           "fp_7_performa": "4",
-          "cap_7_umum": "3",
-          "cap_7_khusus": "3",
-          "cap_7_performa": "4",
+          "cap_7_umum": "1",
+          "cap_7_khusus": "1",
+          "cap_7_performa": "1",
+          "disukai_7": "Plot FP",
+          "alasan_7": "tidak toxic ke tanaman jagung",
           "foto_fp_14": "thumbnail?id=",
           "foto_cap_14": "thumbnail?id=",
           "foto_cap_21": "thumbnail?id=",
           "tgl_estimasi_fgd": "2027-01-06T00:00:00",
-          "_hash": "a2b3613b11a289f30fc1490390ed769c9c77f2e6134a4997584065644fcc358a"
+          "_hash": "2a0d74e1d1031bdf33af5a0b773d2f041b46c1e19bf10d287ed0cfe56800819b"
         },
         "bba0a8cd": {
           "petugas": "Bahtiar Kila",

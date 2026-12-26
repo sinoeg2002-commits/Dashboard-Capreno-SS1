@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS2",
   "id": "bed83bf1",
-  "detected_at": "2026-12-07T20:22:37Z",
+  "detected_at": "2026-12-26T20:21:47Z",
   "fields": {
     "petugas": "Della",
     "nomor_demo": "Lamteng D 02",
@@ -36,7 +36,7 @@
     "cap_21_performa": "4",
     "disukai_21": "Plot Capreno",
     "alasan_21": "Secara visual hasilnya jauh lebih baik di bandingkan FP",
-    "komentar_21": "*Hasil evaluasi produk* 1. Plot capreno hasilnya lebih bersih di bandingkan dengan produk kompetitor  2. \u2060Pada plot capreno Rumput lulangan stuck pertumbuhannya dan mengering (seperti pada gambar A bawah) 3. \u2060Produk kompetitor banyak gulma yang tumbuh kembali (Seperti pada gambar B atas) 4. \u2060Tidak ada efek toxic pada tanaman baik produk kompetitor maupun produk capreno",
+    "komentar_21": "*Hasil evaluasi produk* 1. Plot capreno hasilnya lebih bersih di bandingkan dengan produk kompetitor  2. ⁠Pada plot capreno Rumput lulangan stuck pertumbuhannya dan mengering (seperti pada gambar A bawah) 3. ⁠Produk kompetitor banyak gulma yang tumbuh kembali (Seperti pada gambar B atas) 4. ⁠Tidak ada efek toxic pada tanaman baik produk kompetitor maupun produk capreno",
     "komentar_petani": "Dilihat Dari visual hasilnya jauh lebih bagus di bandingkan dengan produk kompetitor, tidak ada toxic ke tanaman",
     "tgl_estimasi_fgd": "2026-12-25T00:00:00",
     "data_fgd": "Tutup",
@@ -46,6 +46,28 @@
     "foto_fgd_2": "Demo_Images/bed83bf1.Foto 2 FGD.101310.jpg"
   },
   "new_keys": [
+    "lokasi",
+    "koordinat",
+    "petani",
+    "hp_petani",
+    "herbisida_fp",
+    "varietas",
+    "olah_tanah",
+    "pola_tanam",
+    "gulma_sulit",
+    "timing",
+    "tgl_tanam",
+    "tgl_aplikasi",
+    "fp_7_umum",
+    "fp_7_khusus",
+    "fp_7_performa",
+    "cap_7_umum",
+    "cap_7_khusus",
+    "cap_7_performa",
+    "disukai_7",
+    "alasan_7",
+    "foto_fp_7",
+    "foto_cap_7",
     "fp_21_umum",
     "fp_21_khusus",
     "fp_21_performa",
@@ -56,11 +78,11 @@
     "alasan_21",
     "komentar_21",
     "komentar_petani",
+    "tgl_estimasi_fgd",
     "data_fgd",
     "tgl_fgd",
     "hasil_fgd_demo",
     "foto_fgd_1",
-    "foto_fgd_2",
-    "lokasi"
+    "foto_fgd_2"
   ]
 }

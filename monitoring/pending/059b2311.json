@@ -1,7 +1,7 @@
 {
   "sheet": "Demo SS2",
   "id": "059b2311",
-  "detected_at": "2026-12-11T20:19:36Z",
+  "detected_at": "2026-12-26T20:21:47Z",
   "fields": {
     "petugas": "Della",
     "nomor_demo": "Lamteng D 03",
@@ -35,16 +35,26 @@
     "cap_14_performa": "2",
     "disukai_14": "Plot Capreno",
     "alasan_14": "Untuk ke bersihin gulma plot capreno lebih until di bandingkan plot kompetitor , tapi untuk performa tanaman terdapat tanaman bergelombang pada plot capreno",
+    "fp_21_umum": "2",
+    "fp_21_khusus": "3",
+    "fp_21_performa": "3",
+    "cap_21_umum": "3",
+    "cap_21_khusus": "3",
+    "cap_21_performa": "3",
+    "disukai_21": "Plot Capreno",
+    "alasan_21": "Hasil efikasi gulma nya lebih bersih untuk gulma yang sulit di kendalikan seperti lulangan dan gelagah",
+    "komentar_21": "Plot capreno hasilnya lebih bersih untuk rumput lulangan dan Gelagah, tapi untuk gulma rotbellia terdapat gulma yang tumbuh kembali",
     "tgl_estimasi_fgd": "2026-12-18T00:00:00"
   },
   "new_keys": [
-    "fp_14_umum",
-    "fp_14_khusus",
-    "fp_14_performa",
-    "cap_14_umum",
-    "cap_14_khusus",
-    "cap_14_performa",
-    "disukai_14",
-    "alasan_14"
+    "fp_21_umum",
+    "fp_21_khusus",
+    "fp_21_performa",
+    "cap_21_umum",
+    "cap_21_khusus",
+    "cap_21_performa",
+    "disukai_21",
+    "alasan_21",
+    "komentar_21"
   ]
 }

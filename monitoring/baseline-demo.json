@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:21:47Z",
+  "generated_at": "2026-12-27T20:18:38Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -564,7 +564,7 @@
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-          "_hash": "e7b43cc66242b2af99b0543715feda16ddcba647005560bef24ee23a4cf060ba"
+          "_hash": "4a2c2dd8da87052d2c06fb3d2658c065eaecac72f038d9aaf2eb349b98ff2808"
         },
         "398dcf8d": {
           "petugas": "Dwi Aprianto",
@@ -1416,7 +1416,7 @@
           "alasan_14": "Gulma masih bersih. sedangkan fp mulai tumbuh gulma",
           "komentar_petani": "Plot Capreno lebih bersih dibandikan FP",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-          "_hash": "0e40264c3c03c069a40c9ca05d32043836a5d596ba595eb1a2e6f9db6f0ad9c6"
+          "_hash": "1b26e7f8a35610db04908c2620b666fe11f75ed3ef272e7fd2e4dd0f6d4c3f94"
         },
         "059b2311": {
           "petugas": "Della",

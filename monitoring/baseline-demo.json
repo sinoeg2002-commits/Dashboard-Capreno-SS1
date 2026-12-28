@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:18:38Z",
+  "generated_at": "2026-12-28T20:18:49Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -664,10 +664,11 @@
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
           "data_fgd": "Buka",
+          "tgl_fgd": "2026-12-24T00:00:00",
           "hasil_fgd_demo": "Hasil yg di dapat dari pengamatan lahan jagung Bp Mukaji",
           "foto_fgd_1": "Demo_Images/fa391278.Foto 1 FGD.094020.jpg",
           "foto_fgd_2": "Demo_Images/fa391278.Foto 2 FGD.094020.jpg",
-          "_hash": "ab763be4a2b214c99ee7135bdf3435edbb7eaa3d2510f27451bcf49d6f226bb0"
+          "_hash": "0c2dae9ff72ad91b687170021b95b675a415e09e8d9a3db72538bb7ddedbbeb7"
         },
         "d747612f": {
           "petugas": "Lutfi Fauzi",
@@ -725,7 +726,7 @@
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "2027-01-03T00:00:00",
-          "_hash": "e0d4ead118b5fdfb5914c232a2305784a85373a06c6a9d520792ce322cd9baba"
+          "_hash": "7a549365b5a1729e1a42f66e359a905f2d5d2a9d2fa4695ba2518bcd3c838bcc"
         },
         "a0fb6f58": {
           "petugas": "Hendrik Putra Remaja",
@@ -767,7 +768,7 @@
           "foto_cap_21": "uc?export=view&id=",
           "foto_cap_0": "Foto di atas menunjukkan aplikasi produk",
           "tgl_estimasi_fgd": "2027-01-03T00:00:00",
-          "_hash": "fa5bf063ebe3be3245f480cc02cbc5d211f7ab93ae97e7c625bb16f469f5cf0a"
+          "_hash": "ab7f5506eb02d6d17557d8b5a35968217b6b03c10c16b1619e4f6a0c1e13d890"
         },
         "5468fe88": {
           "petugas": "Afriza Adya",
@@ -840,7 +841,7 @@
           "foto_cap_21": "uc?export=view&id=",
           "foto_cap_0": "Foto pada saat aplikasi",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-          "_hash": "a674ef94120f639386b2d3fc2ac074035e7b813993e7e1754c75cf59723f6d4f"
+          "_hash": "db3be69f71211debd88aa08211a0d692206b65db38d721da05e0017a2d71bb7b"
         },
         "1ab2e536": {
           "petugas": "Afriza Adya",

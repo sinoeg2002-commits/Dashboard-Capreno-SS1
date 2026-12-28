@@ -44,6 +44,7 @@
     "foto_cap_21": "uc?export=view&id=",
     "tgl_estimasi_fgd": "1970-02-10T00:00:00",
     "data_fgd": "Buka",
+    "tgl_fgd": "2026-12-24T00:00:00",
     "hasil_fgd_demo": "Hasil yg di dapat dari pengamatan lahan jagung Bp Mukaji",
     "foto_fgd_1": "Demo_Images/fa391278.Foto 1 FGD.094020.jpg",
     "foto_fgd_2": "Demo_Images/fa391278.Foto 2 FGD.094020.jpg"
@@ -51,6 +52,7 @@
   "new_keys": [
     "hasil_fgd_demo",
     "foto_fgd_1",
-    "foto_fgd_2"
+    "foto_fgd_2",
+    "tgl_fgd"
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "sheet": "Demo SS",
+  "id": "768c86ae",
+  "detected_at": "2026-12-29T20:19:00Z",
+  "fields": {
+    "petugas": "Anto Suwanto",
+    "nomor_demo": "Lamsel-SS-AS-08",
+    "id": "768c86ae",
+    "lokasi": "Banjarmasin, Kec. Penengahan, Kabupaten Lampung Selatan, Lampung, Indonesia",
+    "petani": "Susanto",
+    "hp_petani": "082278082559",
+    "olah_tanah": "Plantir",
+    "pola_tanam": "Jagung - Jagung",
+    "gulma_sulit": "Elesuine indica / lulangan , Rottboellia exaltata / branjangan",
+    "timing": "10-15",
+    "tgl_tanam": "2026-12-13T00:00:00",
+    "tgl_aplikasi": "2026-12-29T00:00:00",
+    "foto_fp_21": "uc?export=view&id=",
+    "foto_cap_21": "uc?export=view&id=",
+    "tgl_estimasi_fgd": "2027-01-22T00:00:00"
+  },
+  "new_keys": [
+    "petugas",
+    "nomor_demo",
+    "id",
+    "lokasi",
+    "petani",
+    "hp_petani",
+    "olah_tanah",
+    "pola_tanam",
+    "gulma_sulit",
+    "timing",
+    "tgl_tanam",
+    "tgl_aplikasi",
+    "foto_fp_21",
+    "foto_cap_21",
+    "tgl_estimasi_fgd"
+  ]
+}

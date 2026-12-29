@@ -44,7 +44,10 @@
     "disukai_21": "Plot Capreno",
     "alasan_21": "Hasil efikasi gulma nya lebih bersih untuk gulma yang sulit di kendalikan seperti lulangan dan gelagah",
     "komentar_21": "Plot capreno hasilnya lebih bersih untuk rumput lulangan dan Gelagah, tapi untuk gulma rotbellia terdapat gulma yang tumbuh kembali",
-    "tgl_estimasi_fgd": "2026-12-18T00:00:00"
+    "tgl_estimasi_fgd": "2026-12-18T00:00:00",
+    "data_fgd": "Buka",
+    "foto_fgd_1": "Demo_Images/059b2311.Foto 1 FGD.080853.jpg",
+    "foto_fgd_2": "Demo_Images/059b2311.Foto 2 FGD.085204.jpg"
   },
   "new_keys": [
     "fp_21_umum",
@@ -55,6 +58,9 @@
     "cap_21_performa",
     "disukai_21",
     "alasan_21",
-    "komentar_21"
+    "komentar_21",
+    "data_fgd",
+    "foto_fgd_1",
+    "foto_fgd_2"
   ]
 }

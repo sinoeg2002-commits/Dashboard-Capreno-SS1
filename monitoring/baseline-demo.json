@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:18:49Z",
+  "generated_at": "2026-12-29T20:19:00Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -768,7 +768,7 @@
           "foto_cap_21": "uc?export=view&id=",
           "foto_cap_0": "Foto di atas menunjukkan aplikasi produk",
           "tgl_estimasi_fgd": "2027-01-03T00:00:00",
-          "_hash": "ab7f5506eb02d6d17557d8b5a35968217b6b03c10c16b1619e4f6a0c1e13d890"
+          "_hash": "125d2883ef274b0ce29220cebc1a8994dfae548ed51b0e9e485c7d81ab53b814"
         },
         "5468fe88": {
           "petugas": "Afriza Adya",
@@ -1019,6 +1019,24 @@
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "2027-01-21T00:00:00",
           "_hash": "28727cd577e7bf75df3d283f7feebf007abc38b5376a06e2ae37e900067391ac"
+        },
+        "768c86ae": {
+          "petugas": "Anto Suwanto",
+          "nomor_demo": "Lamsel-SS-AS-08",
+          "id": "768c86ae",
+          "lokasi": "Banjarmasin, Kec. Penengahan, Kabupaten Lampung Selatan, Lampung, Indonesia",
+          "petani": "Susanto",
+          "hp_petani": "082278082559",
+          "olah_tanah": "Plantir",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan , Rottboellia exaltata / branjangan",
+          "timing": "10-15",
+          "tgl_tanam": "2026-12-13T00:00:00",
+          "tgl_aplikasi": "2026-12-29T00:00:00",
+          "foto_fp_21": "uc?export=view&id=",
+          "foto_cap_21": "uc?export=view&id=",
+          "tgl_estimasi_fgd": "2027-01-22T00:00:00",
+          "_hash": "b955ba75ece3d8a666b64983d37f699614f4c5293a33610b3562650815963ebc"
         }
       }
     },
@@ -1462,7 +1480,10 @@
           "alasan_21": "Hasil efikasi gulma nya lebih bersih untuk gulma yang sulit di kendalikan seperti lulangan dan gelagah",
           "komentar_21": "Plot capreno hasilnya lebih bersih untuk rumput lulangan dan Gelagah, tapi untuk gulma rotbellia terdapat gulma yang tumbuh kembali",
           "tgl_estimasi_fgd": "2026-12-18T00:00:00",
-          "_hash": "9222228e4ee5823a3380565136323f3a6473685655c61e512726c6553ba8fb52"
+          "data_fgd": "Buka",
+          "foto_fgd_1": "Demo_Images/059b2311.Foto 1 FGD.080853.jpg",
+          "foto_fgd_2": "Demo_Images/059b2311.Foto 2 FGD.085204.jpg",
+          "_hash": "e34d5dc21d8b995bc8b644248d5b112f1600707ee3db13f6af03187ba20e81ef"
         },
         "44cd0394": {
           "id": "44cd0394",

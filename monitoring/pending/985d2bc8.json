@@ -15,6 +15,13 @@
     "timing": "10-15",
     "tgl_tanam": "2026-12-09T00:00:00",
     "tgl_aplikasi": "2026-12-21T00:00:00",
+    "fp_7_umum": "4",
+    "fp_7_khusus": "3",
+    "fp_7_performa": "3",
+    "cap_7_umum": "4",
+    "cap_7_khusus": "3",
+    "cap_7_performa": "4",
+    "disukai_7": "Plot Capreno",
     "foto_fp_21": "uc?export=view&id=",
     "foto_cap_21": "uc?export=view&id=",
     "foto_cap_0": "05",
@@ -36,6 +43,13 @@
     "foto_fp_21",
     "foto_cap_21",
     "foto_cap_0",
-    "tgl_estimasi_fgd"
+    "tgl_estimasi_fgd",
+    "fp_7_umum",
+    "fp_7_khusus",
+    "fp_7_performa",
+    "cap_7_umum",
+    "cap_7_khusus",
+    "cap_7_performa",
+    "disukai_7"
   ]
 }

@@ -15,12 +15,33 @@
     "olah_tanah": "Tanpa olah tanah (menggunakan herbisida non selektif untuk land clearing)",
     "pola_tanam": "Jagung - Jagung , Jagung - Singkong",
     "gulma_sulit": "Cyperus rotundus / tekian",
-    "timing": ">30",
+    "timing": "10-15",
+    "tgl_tanam": "2026-11-29T00:00:00",
+    "tgl_aplikasi": "2026-12-20T00:00:00",
+    "fp_7_umum": "2",
+    "fp_7_khusus": "2",
+    "fp_7_performa": "3",
+    "cap_7_umum": "3",
+    "cap_7_khusus": "2",
+    "cap_7_performa": "2",
+    "disukai_7": "Plot Capreno",
+    "alasan_7": "Sdh terlihat efikasi pada gulma",
     "foto_fp_21": "uc?export=view&id=",
     "foto_cap_21": "uc?export=view&id=",
     "tgl_estimasi_fgd": "1970-02-10T00:00:00"
   },
   "new_keys": [
-    "varietas"
+    "varietas",
+    "timing",
+    "tgl_tanam",
+    "tgl_aplikasi",
+    "fp_7_umum",
+    "fp_7_khusus",
+    "fp_7_performa",
+    "cap_7_umum",
+    "cap_7_khusus",
+    "cap_7_performa",
+    "disukai_7",
+    "alasan_7"
   ]
 }

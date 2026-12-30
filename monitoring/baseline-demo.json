@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:19:00Z",
+  "generated_at": "2026-12-30T20:18:52Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -962,11 +962,18 @@
           "timing": "10-15",
           "tgl_tanam": "2026-12-09T00:00:00",
           "tgl_aplikasi": "2026-12-21T00:00:00",
+          "fp_7_umum": "4",
+          "fp_7_khusus": "3",
+          "fp_7_performa": "3",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "3",
+          "cap_7_performa": "4",
+          "disukai_7": "Plot Capreno",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "foto_cap_0": "05",
           "tgl_estimasi_fgd": "2027-01-18T00:00:00",
-          "_hash": "d0918789329328c5ce8f7d1a324a5191ff76ad17e7b1c05c79a45965960b6593"
+          "_hash": "6d0853f319b318b86921f46b9cb241d4ee0d49a128bf4f76b8f9292c07ac06cb"
         },
         "630075c8": {
           "petugas": "Afriza Adya",
@@ -981,11 +988,21 @@
           "olah_tanah": "Tanpa olah tanah (menggunakan herbisida non selektif untuk land clearing)",
           "pola_tanam": "Jagung - Jagung , Jagung - Singkong",
           "gulma_sulit": "Cyperus rotundus / tekian",
-          "timing": ">30",
+          "timing": "10-15",
+          "tgl_tanam": "2026-11-29T00:00:00",
+          "tgl_aplikasi": "2026-12-20T00:00:00",
+          "fp_7_umum": "2",
+          "fp_7_khusus": "2",
+          "fp_7_performa": "3",
+          "cap_7_umum": "3",
+          "cap_7_khusus": "2",
+          "cap_7_performa": "2",
+          "disukai_7": "Plot Capreno",
+          "alasan_7": "Sdh terlihat efikasi pada gulma",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "1970-02-10T00:00:00",
-          "_hash": "90db42768d0808c9b64550be7ff415ff57ba96c50e5d7b1ea86138e712066bb2"
+          "_hash": "e012d1f69de6007315675d4bbcc3842d43eda3f3e3a35c5a72d6e642ced3aff4"
         },
         "b7df534a": {
           "petugas": "Anto Suwanto",
@@ -994,16 +1011,24 @@
           "lokasi": "Sumber Sari, Kec. Sragi, Kabupaten Lampung Selatan, Lampung, Indonesia",
           "petani": "Rakimin",
           "hp_petani": "085380416428",
+          "varietas": "Advanta Jago",
           "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
           "pola_tanam": "Jagung - Jagung",
           "gulma_sulit": "Elesuine indica / lulangan , Cynodon dactylon / grinting",
           "timing": "10-15",
           "tgl_tanam": "2026-12-07T00:00:00",
           "tgl_aplikasi": "2026-12-22T00:00:00",
+          "fp_7_umum": "3",
+          "fp_7_khusus": "2",
+          "fp_7_performa": "4",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "4",
+          "cap_7_performa": "2",
+          "disukai_7": "Plot Capreno",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "2027-01-16T00:00:00",
-          "_hash": "9394bc574785cf3b0de184cb0ea14223244e3ea01b9baabe8766d978dc1e1378"
+          "_hash": "cc4f6526451be529605d96f6519e2b34766bea3251902158785883721e3d29ec"
         },
         "ef266b8c": {
           "petugas": "Anto Suwanto",
@@ -1012,13 +1037,23 @@
           "lokasi": "Bangun Rejo, Kec. Ketapang, Kabupaten Lampung Selatan, Lampung, Indonesia",
           "petani": "Winten",
           "hp_petani": "085709805046",
+          "olah_tanah": "Olah tanah sempurna (menggunakan traktor)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan , Rottboellia exaltata / branjangan",
           "timing": "10-15",
           "tgl_tanam": "2026-12-12T00:00:00",
           "tgl_aplikasi": "2026-12-23T00:00:00",
+          "fp_7_umum": "4",
+          "fp_7_khusus": "3",
+          "fp_7_performa": "4",
+          "cap_7_umum": "4",
+          "cap_7_khusus": "3",
+          "cap_7_performa": "4",
+          "disukai_7": "Plot FP",
           "foto_fp_21": "uc?export=view&id=",
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "2027-01-21T00:00:00",
-          "_hash": "28727cd577e7bf75df3d283f7feebf007abc38b5376a06e2ae37e900067391ac"
+          "_hash": "ee558c0c97e5e9715e2fb1205721d312f9fb8963697644bfa83711b920d666ae"
         },
         "768c86ae": {
           "petugas": "Anto Suwanto",
@@ -1037,6 +1072,27 @@
           "foto_cap_21": "uc?export=view&id=",
           "tgl_estimasi_fgd": "2027-01-22T00:00:00",
           "_hash": "b955ba75ece3d8a666b64983d37f699614f4c5293a33610b3562650815963ebc"
+        },
+        "b59557e1": {
+          "petugas": "Afriza Adya",
+          "nomor_demo": "05",
+          "id": "b59557e1",
+          "lokasi": "Bandar Agung, Kec. Bandar Sribawono, Kabupaten Lampung Timur, Lampung, Indonesia",
+          "koordinat": "-5.292652, 105.693836",
+          "petani": "Pramugi",
+          "hp_petani": "085273718462",
+          "herbisida_fp": "Algojo",
+          "varietas": "NK7328 (Sumo)",
+          "olah_tanah": "Tanpa olah tanah (menggunakan herbisida non selektif untuk land clearing)",
+          "pola_tanam": "Jagung - Jagung",
+          "gulma_sulit": "Elesuine indica / lulangan",
+          "timing": "10-15",
+          "tgl_tanam": "2026-12-08T00:00:00",
+          "tgl_aplikasi": "2026-12-29T00:00:00",
+          "foto_fp_21": "uc?export=view&id=",
+          "foto_cap_21": "uc?export=view&id=",
+          "tgl_estimasi_fgd": "1970-02-10T00:00:00",
+          "_hash": "fe0d9dea5426209811c6fcf598bf4c7b459661a5ad702c41b85bfaa6b0fbd6fb"
         }
       }
     },
@@ -1290,12 +1346,12 @@
           "komentar_21": "*Hasil evaluasi produk* 1. Plot capreno hasilnya lebih bersih di bandingkan dengan produk kompetitor  2. ⁠Pada plot capreno Rumput lulangan stuck pertumbuhannya dan mengering (seperti pada gambar A bawah) 3. ⁠Produk kompetitor banyak gulma yang tumbuh kembali (Seperti pada gambar B atas) 4. ⁠Tidak ada efek toxic pada tanaman baik produk kompetitor maupun produk capreno",
           "komentar_petani": "Dilihat Dari visual hasilnya jauh lebih bagus di bandingkan dengan produk kompetitor, tidak ada toxic ke tanaman",
           "tgl_estimasi_fgd": "2026-12-25T00:00:00",
-          "data_fgd": "Tutup",
+          "data_fgd": "Buka",
           "tgl_fgd": "2026-11-28T00:00:00",
           "hasil_fgd_demo": "*Hasil Diskusi dengan Petani*\n\nBerdasarkan hasil diskusi bersama petani, diperoleh beberapa informasi sebagai berikut:\n\n*Jenis Gulma Dominan*\n   Berdasarkan pengalaman petani, jenis gulma yang cukup sulit dikendalikan pada area pertanaman jagung di wilayah tersebut adalah lulangan dan gelagah.\n\n*Kebiasaan Aplikasi Herbisida*\n   Petani umumnya melakukan aplikasi herbisida sebanyak dua kali dalam satu musim tanam, yaitu pada umur tanaman 15 HSA dan 25 HSA. Petani juga terbiasa menggunakan produk yang sama untuk kedua aplikasi tersebut. Sebagai contoh, apabila aplikasi pertama menggunakan Macerio, maka aplikasi kedua juga menggunakan produk Macerio.\n\n*Perbandingan Efikasi Produk*\n   Berdasarkan hasil pengamatan di lapangan, plot Capreno menunjukkan efikasi pengendalian gulma yang lebih baik dibandingkan produk kompetitor (Macerio). Hal ini terlihat dari kondisi lahan pada plot Capreno yang secara visual tampak lebih bersih dibandingkan plot pembanding.\n\n*Selektivitas terhadap Tanaman Jagung*\n   Selama pengamatan, tidak ditemukan gejala fitotoksisitas atau efek keracunan pada tanaman jagung, baik pada plot aplikasi Capreno maupun plot aplikasi produk kompetitor.\n\n*Kesimpulan*\nBerdasarkan hasil FGD dan pengamatan di lapangan, Capreno menunjukkan performa pengendalian gulma yang lebih baik dibandingkan produk pembanding Macerio. Hal ini ditunjukkan melalui nilai efikasi Capreno sebesar 4, sedangkan Macerio memperoleh nilai 2.\n\nDari sisi performa tanaman, kedua produk menunjukkan hasil yang sama dengan nilai 4. Selain itu, tidak ditemukan gejala fitotoksisitas pada kedua plot selama pengamatan.\n\nHasil FGD ini menunjukkan adanya potensi Capreno sebagai solusi pengendalian gulma pada pertanaman jagung, khususnya untuk menghadapi permasalahan gulma lulangan dan gelagah di wilayah Muji Rahayu, Seputih Agung.",
           "foto_fgd_1": "Demo_Images/bed83bf1.Foto 1 FGD.101310.jpg",
           "foto_fgd_2": "Demo_Images/bed83bf1.Foto 2 FGD.101310.jpg",
-          "_hash": "8944655455e616703a389a27e65b3c2ce3bd0b589400ce0c3f5e3399857931d1"
+          "_hash": "ba2314d89ca8ee3ea2800647e68d57af829174108659480ae0efa546cc329e9c"
         },
         "8a5d99b4": {
           "petugas": "Rio Junaidi",

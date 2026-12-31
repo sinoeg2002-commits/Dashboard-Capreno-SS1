@@ -27,10 +27,13 @@
     "disukai_7": "Plot Capreno",
     "alasan_7": "Lahan lebih bersih bebas dari gulma",
     "fp_14_umum": "3",
+    "fp_14_khusus": "3",
+    "fp_14_performa": "4",
     "cap_14_umum": "4",
     "cap_14_khusus": "4",
     "cap_14_performa": "3",
     "disukai_14": "Plot Capreno",
+    "alasan_14": "Lahan nya lebih bersih, gulma teratasi",
     "fp_21_umum": "3",
     "fp_21_khusus": "3",
     "fp_21_performa": "4",
@@ -41,9 +44,16 @@
     "foto_fp_21": "uc?export=view&id=",
     "foto_cap_21": "uc?export=view&id=",
     "foto_cap_0": "Foto di atas menunjukkan aplikasi produk",
-    "tgl_estimasi_fgd": "2027-01-03T00:00:00"
+    "tgl_estimasi_fgd": "2027-01-03T00:00:00",
+    "data_fgd": "Buka",
+    "tgl_fgd": "2026-12-28T00:00:00"
   },
   "new_keys": [
-    "timing"
+    "timing",
+    "fp_14_khusus",
+    "fp_14_performa",
+    "alasan_14",
+    "data_fgd",
+    "tgl_fgd"
   ]
 }

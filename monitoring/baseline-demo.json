@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:18:52Z",
+  "generated_at": "2026-12-31T20:17:29Z",
   "schema_version": 5,
   "sheets": {
     "Demo SS": {
@@ -753,10 +753,13 @@
           "disukai_7": "Plot Capreno",
           "alasan_7": "Lahan lebih bersih bebas dari gulma",
           "fp_14_umum": "3",
+          "fp_14_khusus": "3",
+          "fp_14_performa": "4",
           "cap_14_umum": "4",
           "cap_14_khusus": "4",
           "cap_14_performa": "3",
           "disukai_14": "Plot Capreno",
+          "alasan_14": "Lahan nya lebih bersih, gulma teratasi",
           "fp_21_umum": "3",
           "fp_21_khusus": "3",
           "fp_21_performa": "4",
@@ -768,7 +771,9 @@
           "foto_cap_21": "uc?export=view&id=",
           "foto_cap_0": "Foto di atas menunjukkan aplikasi produk",
           "tgl_estimasi_fgd": "2027-01-03T00:00:00",
-          "_hash": "125d2883ef274b0ce29220cebc1a8994dfae548ed51b0e9e485c7d81ab53b814"
+          "data_fgd": "Buka",
+          "tgl_fgd": "2026-12-28T00:00:00",
+          "_hash": "0aad252d7fd49534877300b32e31dadbe29fad0605fc72a93ce037592d0b5b95"
         },
         "5468fe88": {
           "petugas": "Afriza Adya",
